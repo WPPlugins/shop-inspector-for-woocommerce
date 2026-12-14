@@ -1,0 +1,511 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.29\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shop-inspector-for-woocommerce\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fa_IR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: shop-inspector-for-woocommerce\n"
+
+msgid "A friendly Shop Inspector mascot holding a heart and magnifying glass"
+msgstr "شخصیت بامزه بازرس فروشگاه با ذره‌بین و قلبی برای قدردانی از حمایت شما"
+
+msgid "A little donation goes a long way"
+msgstr "یک حمایت کوچک، همراهی بزرگی است"
+
+msgid "A selected product category does not exist."
+msgstr "یکی از دسته‌بندی‌های انتخاب‌شده وجود ندارد."
+
+msgid "A variation cannot be edited."
+msgstr "یکی از تنوع‌ها قابل ویرایش نیست."
+
+msgid "A variation price cannot be edited."
+msgstr "قیمت یکی از تنوع‌ها قابل ویرایش نیست."
+
+msgid "A variation stock value cannot be edited."
+msgstr "موجودی یکی از تنوع‌ها قابل ویرایش نیست."
+
+msgid "Action"
+msgstr "عملیات"
+
+msgid "Address copied."
+msgstr "آدرس کپی شد."
+
+msgid "All issue types"
+msgstr "همه مشکلات"
+
+msgid "An error occurred while scanning."
+msgstr "در اجرای بررسی خطایی رخ داد."
+
+msgid "Available on backorder"
+msgstr "قابل پیش‌خرید"
+
+msgid "Average health score"
+msgstr "میانگین امتیاز سلامت"
+
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+msgid "Check all variations"
+msgstr "بررسی همه تنوع‌ها"
+
+msgid "Check purchasable variations only"
+msgstr "فقط تنوع‌های فعال و قابل‌فروش"
+
+msgid "Check your store quality!"
+msgstr "فروشگاه خود را از نظر کیفیت بررسی کنید!"
+
+msgid "Choose a product image"
+msgstr "انتخاب تصویر محصول"
+
+msgid "Choose a valid stock status for every variation."
+msgstr "برای هر تنوع وضعیت موجودی معتبری انتخاب کنید."
+
+msgid "Choose a valid stock status."
+msgstr "وضعیت موجودی معتبری انتخاب کنید."
+
+msgid "Choose how to donate"
+msgstr "روش حمایت را انتخاب کنید"
+
+msgid "Choose how variation prices are checked."
+msgstr "مشخص کنید قیمت تنوع‌های محصولات متغیر چگونه بررسی شود."
+
+msgid "Choose image"
+msgstr "انتخاب تصویر"
+
+msgid "Choose the calendar used for the latest scan date and CSV filenames. Site-local time is preserved."
+msgstr "تقویم نمایش تاریخ آخرین اسکن و نام فایل CSV را انتخاب کنید. زمان محلی سایت حفظ می‌شود."
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Continue to secure payment"
+msgstr "رفتن به صفحه پرداخت"
+
+msgid "Copy wallet address"
+msgstr "کپی آدرس کیف پول"
+
+msgid "Could not copy. Please copy manually."
+msgstr "کپی انجام نشد؛ آدرس را دستی کپی کنید."
+
+msgid "Could not load product fields."
+msgstr "بارگذاری فیلدهای محصول ممکن نشد."
+
+msgid "Critical issues"
+msgstr "مشکلات بحرانی"
+
+msgid "Cryptocurrency"
+msgstr "ارز دیجیتال"
+
+msgid "Dashboard"
+msgstr "داشبورد"
+
+msgid "Date calendar"
+msgstr "تقویم نمایش تاریخ‌ها"
+
+msgid "Description"
+msgstr "توضیحات کامل"
+
+msgid "Developed by"
+msgstr "توسعه:"
+
+msgid "Donate to the project"
+msgstr "حمایت مالی از پروژه"
+
+msgid "Donation is entirely optional and does not unlock paid features or change plugin functionality."
+msgstr "حمایت کاملاً اختیاری است و هیچ قابلیت پولی یا امکان ویژه‌ای را فعال نمی‌کند و تغییری در عملکرد افزونه نمی‌دهد."
+
+msgid "Donation methods are not configured yet."
+msgstr "روش‌های حمایت هنوز تنظیم نشده‌اند."
+
+msgid "Download CSV report"
+msgstr "دانلود گزارش CSV"
+
+msgid "Edit link"
+msgstr "لینک ویرایش"
+
+msgid "Edit product"
+msgstr "ویرایش محصول"
+
+msgid "Edit unavailable"
+msgstr "ویرایش در دسترس نیست"
+
+msgid "Enter a product SKU."
+msgstr "شناسهٔ SKU محصول را وارد کنید."
+
+msgid "Enter a valid non-negative product price."
+msgstr "یک قیمت معتبر و نامنفی وارد کنید."
+
+msgid "Enter a valid non-negative stock quantity for every variation."
+msgstr "برای هر تنوع مقدار معتبر و نامنفی موجودی وارد کنید."
+
+msgid "Enter a valid non-negative stock quantity."
+msgstr "یک مقدار معتبر و نامنفی برای موجودی وارد کنید."
+
+msgid "Enter a valid variation price."
+msgstr "یک قیمت معتبر برای تنوع وارد کنید."
+
+msgid "Enter a valid weight for every listed variation."
+msgstr "برای هر تنوع فهرست‌شده وزن معتبر وارد کنید."
+
+msgid "Enter a valid weight greater than zero."
+msgstr "وزنی معتبر و بزرگ‌تر از صفر وارد کنید."
+
+msgid "Every contribution, no matter the size, means a lot. Thank you for being part of this journey."
+msgstr "هر میزان حمایتی، فارغ از اندازه آن، ارزشمند است. ممنون که بخشی از این مسیر هستید."
+
+msgid "Featured image"
+msgstr "تصویر شاخص"
+
+msgid "Filter by detected issue"
+msgstr "فیلتر بر اساس مشکل شناسایی‌شده"
+
+msgid "Gregorian"
+msgstr "میلادی"
+
+msgid "Health score"
+msgstr "امتیاز سلامت"
+
+msgid "Healthy products"
+msgstr "محصولات سالم"
+
+msgid "Help Shop Inspector grow"
+msgstr "کمک کنید بازرس فروشگاه رشد کند"
+
+msgid "Hide edit fields"
+msgstr "بستن فیلدهای ویرایش"
+
+msgid "Important: send only the selected cryptocurrency using the exact network shown above. Transfers on the wrong network may be lost."
+msgstr "مهم: فقط همان ارز انتخاب‌شده را از طریق شبکه‌ای که نمایش داده شده ارسال کنید. انتقال از شبکه اشتباه ممکن است برای همیشه از دست برود."
+
+msgid "In stock"
+msgstr "موجود"
+
+msgid "Invalid WooCommerce weight unit"
+msgstr "واحد وزن ووکامرس نامعتبر است"
+
+msgid "Issue details"
+msgstr "جزئیات مشکلات یافت‌شده"
+
+msgid "Issues"
+msgstr "مشکلات"
+
+msgid "Issues found"
+msgstr "مشکلات شناسایی‌شده"
+
+msgid "Last scan"
+msgstr "آخرین بررسی"
+
+msgid "Loading detected fields..."
+msgstr "در حال بارگذاری فیلدهای شناسایی‌شده..."
+
+msgid "Loading product editor..."
+msgstr "در حال بارگذاری ویرایشگر محصول..."
+
+msgid "Missing SKU"
+msgstr "شناسه SKU ندارد"
+
+msgid "Missing featured image"
+msgstr "تصویر شاخص ندارد"
+
+msgid "Missing full description"
+msgstr "توضیحات کامل ندارد"
+
+msgid "Missing or invalid shipping weight"
+msgstr "وزن محصول نیازمند ارسال خالی یا نامعتبر است"
+
+msgid "Missing short description"
+msgstr "توضیح کوتاه ندارد"
+
+msgid "Network: %s"
+msgstr "شبکه: %s"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "No editable product fields were submitted."
+msgstr "فیلد قابل ویرایشی ارسال نشده است."
+
+msgid "No issues detected"
+msgstr "موردی شناسایی نشد"
+
+msgid "No matching variation can be edited in this panel."
+msgstr "تنوع قابل‌ویرایشی در این بخش پیدا نشد."
+
+msgid "No product changes were submitted."
+msgstr "تغییری برای ذخیره ارسال نشده است."
+
+msgid "No products match the filter."
+msgstr "محصولی با این فیلتر پیدا نشد."
+
+msgid "No report has been generated yet. Click \"Start new scan\" to begin."
+msgstr "هنوز گزارشی ثبت نشده است. برای شروع، روی «شروع اسکن جدید» کلیک کنید."
+
+msgid "No report yet"
+msgstr "هنوز گزارشی نیست"
+
+msgid "No valid price"
+msgstr "قیمت معتبر ندارد"
+
+msgid "No variation price changes were submitted."
+msgstr "تغییر قیمتی برای تنوع‌ها ارسال نشده است."
+
+msgid "No variation stock changes were submitted."
+msgstr "تغییر موجودی برای تنوع‌ها ارسال نشده است."
+
+msgid "No variation weight changes were submitted."
+msgstr "تغییر وزنی برای تنوع‌ها ارسال نشده است."
+
+msgid "Not scanned yet"
+msgstr "هنوز بررسی نشده"
+
+msgid "One or more submitted fields cannot be edited here."
+msgstr "یک یا چند فیلد ارسالی در این بخش قابل ویرایش نیست."
+
+msgid "One or more variations have no valid price"
+msgstr "یک یا چند تنوع بدون قیمت معتبر"
+
+msgid "Open WooCommerce settings"
+msgstr "بازکردن تنظیمات ووکامرس"
+
+msgid "Out of stock"
+msgstr "ناموجود"
+
+msgid "Page {current} of {total}"
+msgstr "صفحه {current} از {total}"
+
+msgid "Preparing product scan..."
+msgstr "آماده‌سازی بررسی محصولات..."
+
+msgid "Preparing..."
+msgstr "آماده‌سازی..."
+
+msgid "Previous"
+msgstr "قبلی"
+
+msgid "Price"
+msgstr "قیمت"
+
+msgid "Product"
+msgstr "محصول"
+
+msgid "Product Scan Settings"
+msgstr "تنظیمات بررسی محصولات"
+
+msgid "Product categories are invalid."
+msgstr "دسته‌بندی‌های محصول معتبر نیستند."
+
+msgid "Product categories could not be loaded."
+msgstr "بارگذاری دسته‌بندی‌های محصول ممکن نشد."
+
+msgid "Product changes saved."
+msgstr "تغییرات محصول ذخیره شد."
+
+msgid "Product name"
+msgstr "نام محصول"
+
+msgid "Product report pages"
+msgstr "صفحه‌های گزارش محصولات"
+
+msgid "Product scan completed."
+msgstr "بررسی محصولات به پایان رسید."
+
+msgid "Product text is invalid."
+msgstr "متن محصول معتبر نیست."
+
+msgid "Products in report"
+msgstr "محصولات در گزارش"
+
+msgid "QR code for %s"
+msgstr "کد QR برای %s"
+
+msgid "QR could not be generated; copy the address instead."
+msgstr "ساخت QR ممکن نشد؛ آدرس را کپی کنید."
+
+msgid "Regular price"
+msgstr "قیمت عادی"
+
+msgid "Report actions"
+msgstr "عملیات گزارش"
+
+msgid "Report is ready"
+msgstr "گزارش آماده است"
+
+msgid "Report summary"
+msgstr "خلاصه گزارش"
+
+msgid "Retry"
+msgstr "تلاش دوباره"
+
+msgid "Rows per page"
+msgstr "تعداد ردیف در صفحه"
+
+msgid "Run a scan to download the report."
+msgstr "برای دانلود گزارش، ابتدا یک بررسی انجام دهید."
+
+msgid "SKU"
+msgstr "شناسه SKU"
+
+msgid "Sale price"
+msgstr "قیمت فروش ویژه"
+
+msgid "Save changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Save settings"
+msgstr "ذخیره تنظیمات"
+
+msgid "Saving..."
+msgstr "در حال ذخیره..."
+
+msgid "Scan completed"
+msgstr "اسکن انجام شده"
+
+msgid "Scan settings"
+msgstr "تنظیمات بررسی"
+
+msgid "Scan status"
+msgstr "وضعیت بررسی"
+
+msgid "Scan your products to find missing data, pricing and content problems, and fix them right from this page."
+msgstr "با بازرس فروشگاه، مشکلات قیمت، تصویر و محتوای محصولات را شناسایی کنید و همین‌جا برای بهبود آن‌ها اقدام کنید."
+
+msgid "Scanning products"
+msgstr "در حال بررسی محصولات"
+
+msgid "Search product name..."
+msgstr "جستجوی نام محصول..."
+
+msgid "Select a cryptocurrency to see its wallet and QR code."
+msgstr "ارز دیجیتال موردنظر را انتخاب کنید تا آدرس کیف پول و کد QR نمایش داده شود."
+
+msgid "Select a valid product image."
+msgstr "یک تصویر معتبر برای محصول انتخاب کنید."
+
+msgid "Select at least one product category."
+msgstr "حداقل یک دسته‌بندی برای محصول انتخاب کنید."
+
+msgid "Selected network"
+msgstr "شبکه انتخاب‌شده"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Settings saved successfully."
+msgstr "تنظیمات با موفقیت ذخیره شد."
+
+msgid "Shipping weight"
+msgstr "وزن محصول"
+
+msgid "Shop Inspector"
+msgstr "بازرس فروشگاه"
+
+msgid "Shop Inspector Product Health"
+msgstr "سلامت محصول بازرس فروشگاه"
+
+msgid "Shop Inspector is built with care to make WooCommerce stores healthier. If it has saved you time or helped you improve your store, you can donate to its continued development."
+msgstr "بازرس فروشگاه با دقت ساخته شده تا مدیریت و سلامت فروشگاه‌های ووکامرسی ساده‌تر شود. اگر این ابزار در زمان شما صرفه‌جویی کرده یا به بهبود فروشگاهتان کمک کرده، می‌توانید با حمایت خود به ادامه توسعه آن کمک کنید."
+
+msgid "Shop Inspector sections"
+msgstr "بخش‌های بازرس فروشگاه"
+
+msgid "Short description"
+msgstr "توضیح کوتاه"
+
+msgid "Show fields to fix"
+msgstr "نمایش فیلدهای نیازمند اصلاح"
+
+msgid "Solar Hijri (Jalali)"
+msgstr "شمسی"
+
+msgid "Start new scan"
+msgstr "شروع اسکن جدید"
+
+msgid "Stock"
+msgstr "موجودی"
+
+msgid "Stock quantity"
+msgstr "تعداد موجودی"
+
+msgid "Stock status"
+msgstr "وضعیت موجودی"
+
+msgid "Support"
+msgstr "پشتیبانی"
+
+msgid "The first option checks every variation. The second option checks only published, purchasable variations."
+msgstr "در حالت اول تمام تنوع‌ها بررسی می‌شوند؛ در حالت دوم فقط تنوع‌های واجد شرایط فروش بررسی خواهند شد."
+
+msgid "The media library is unavailable. Reload the page and try again."
+msgstr "کتابخانهٔ رسانه در دسترس نیست. صفحه را تازه‌سازی و دوباره تلاش کنید."
+
+msgid "The product ID is invalid."
+msgstr "شناسهٔ محصول معتبر نیست."
+
+msgid "The product changes are invalid."
+msgstr "مقادیر ویرایش محصول معتبر نیستند."
+
+msgid "The product was saved, but its report could not be refreshed. Run the scan again."
+msgstr "محصول ذخیره شد، اما گزارش آن به‌روز نشد. لطفاً دوباره اسکن را اجرا کنید."
+
+msgid "The product was saved, but its report could not be saved. Run the scan again."
+msgstr "محصول ذخیره شد، اما گزارش آن ذخیره نشد. لطفاً دوباره اسکن را اجرا کنید."
+
+msgid "This is a store-wide WooCommerce setting, not a product field."
+msgstr "این گزینه تنظیم عمومی ووکامرس است و به یک محصول خاص تعلق ندارد."
+
+msgid "Uncategorized"
+msgstr "دسته‌بندی نشده"
+
+msgid "Use this image"
+msgstr "استفاده از این تصویر"
+
+msgid "Variation price check"
+msgstr "معیار بررسی قیمت تنوع‌ها"
+
+msgid "Variation prices"
+msgstr "قیمت تنوع‌ها"
+
+msgid "Variation prices are invalid."
+msgstr "قیمت تنوع‌ها معتبر نیست."
+
+msgid "Variation stock values are invalid."
+msgstr "مقادیر موجودی تنوع‌ها معتبر نیستند."
+
+msgid "Variation weights"
+msgstr "وزن تنوع‌ها"
+
+msgid "Variation weights are invalid."
+msgstr "وزن تنوع‌ها معتبر نیست."
+
+msgid "Version"
+msgstr "نسخه"
+
+msgid "Wallet address"
+msgstr "آدرس کیف پول"
+
+msgid "Warnings"
+msgstr "هشدارها"
+
+msgid "Weight unit"
+msgstr "واحد وزن"
+
+msgid "WooCommerce product quality inspector"
+msgstr "بازرس کیفیت محصولات ووکامرس"
+
+msgid "You cannot edit this product."
+msgstr "اجازهٔ ویرایش این محصول را ندارید."
+
+msgid "You do not have permission to edit products."
+msgstr "اجازهٔ ویرایش محصولات را ندارید."
+
+msgid "products scanned"
+msgstr "محصول بررسی‌شده"
+
+msgid "{count} products"
+msgstr "{count} محصول"
+
+msgid "← Back to dashboard"
+msgstr "← بازگشت به داشبورد"
