@@ -1,0 +1,649 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.54\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: shop-inspector-for-woocommerce\n"
+
+msgid "A friendly Shop Inspector mascot holding a heart and magnifying glass"
+msgstr "Mascota amigable de Shop Inspector sosteniendo un corazón y una lupa"
+
+msgid "A little donation goes a long way"
+msgstr "Una pequeña donación puede lograr mucho"
+
+msgid "A selected product category does not exist."
+msgstr "La categoría de producto seleccionada no existe."
+
+msgid "A selected shipping class does not exist."
+msgstr "La clase de envío seleccionada no existe."
+
+msgid "A variation cannot be edited."
+msgstr "No se puede editar una variación."
+
+msgid "A variation price cannot be edited."
+msgstr "No se puede editar el precio de una variación."
+
+msgid "A variation stock value cannot be edited."
+msgstr "No se puede editar el valor de inventario de una variación."
+
+msgid "Access denied"
+msgstr "Acceso denegado"
+
+msgid "Action"
+msgstr "Acción"
+
+msgid "Address copied."
+msgstr "Dirección copiada."
+
+msgid "All issue types"
+msgstr "Todos los tipos de incidencias"
+
+msgid "An error occurred while scanning."
+msgstr "Se ha producido un error durante el análisis."
+
+msgid "An internal error occurred while canceling the scan."
+msgstr "Se ha producido un error interno al cancelar el análisis."
+
+msgid "An internal error occurred while scanning products."
+msgstr "Se ha producido un error interno al analizar los productos."
+
+msgid "An internal error occurred while starting the scan."
+msgstr "Se ha producido un error interno al iniciar el análisis."
+
+msgid "Available on backorder"
+msgstr "Disponible para reserva"
+
+msgid "Average health score"
+msgstr "Puntuación media de salud"
+
+msgid "Categories"
+msgstr "Categorías"
+
+msgid "Check all variations"
+msgstr "Comprobar todas las variaciones"
+
+msgid "Check purchasable variations only"
+msgstr "Comprobar solo las variaciones comprables"
+
+msgid "Check your store quality!"
+msgstr "¡Comprueba la calidad de tu tienda!"
+
+msgid "Choose a product image"
+msgstr "Elige una imagen del producto"
+
+msgid "Choose a valid shipping class."
+msgstr "Selecciona una clase de envío válida."
+
+msgid "Choose a valid stock status for every variation."
+msgstr "Selecciona un estado de inventario válido para cada variación."
+
+msgid "Choose a valid stock status."
+msgstr "Selecciona un estado de inventario válido."
+
+msgid "Choose how products are checked."
+msgstr "Elige cómo se revisan los productos."
+
+msgid "Choose how to donate"
+msgstr "Elige cómo donar"
+
+msgid "Choose image"
+msgstr "Elegir imagen"
+
+msgid "Choose the calendar used for the latest scan date and CSV filenames. Site-local time is preserved."
+msgstr "Elige el calendario para la fecha del último análisis y los nombres de archivos CSV. Se conserva la hora local del sitio."
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Welcome to Shop Inspector"
+msgstr "Te damos la bienvenida a Shop Inspector"
+
+msgid "Take a quick tour to learn the main areas of the module."
+msgstr "Realiza un recorrido rápido para conocer las secciones principales del módulo."
+
+msgid "Finish"
+msgstr "Finalizar"
+
+msgid "Skip tour"
+msgstr "Omitir recorrido"
+
+msgid "Module guide"
+msgstr "Guía del módulo"
+
+msgid "Step {current} of {total}"
+msgstr "Paso {current} de {total}"
+
+msgid "Dashboard overview"
+msgstr "Resumen del escritorio"
+
+msgid "Use these tabs to switch between the dashboard and scan settings."
+msgstr "Usa estas pestañas para cambiar entre el escritorio y los ajustes de análisis."
+
+msgid "Start a product scan"
+msgstr "Iniciar un análisis de productos"
+
+msgid "Start a scan to inspect your WooCommerce products and build a quality report."
+msgstr "Inicia un análisis para revisar tus productos de WooCommerce y crear un informe de calidad."
+
+msgid "Store health summary"
+msgstr "Resumen de salud de la tienda"
+
+msgid "Review the average health score and the number of critical issues, warnings, and healthy products."
+msgstr "Consulta la puntuación media de salud y el número de problemas críticos, advertencias y productos saludables."
+
+msgid "Issue details and filters"
+msgstr "Detalles y filtros de problemas"
+
+msgid "Search products, filter detected issues, review health scores, and open products to fix them."
+msgstr "Busca productos, filtra los problemas detectados, revisa las puntuaciones de salud y abre los productos para corregirlos."
+
+msgid "Reports and scan status"
+msgstr "Informes y estado del análisis"
+
+msgid "Download the report and check when the latest scan was performed."
+msgstr "Descarga el informe y consulta cuándo se realizó el último análisis."
+
+msgid "Continue to secure payment"
+msgstr "Continuar al pago seguro"
+
+msgid "Copy wallet address"
+msgstr "Copiar dirección de la cartera"
+
+msgid "Could not copy. Please copy manually."
+msgstr "No se pudo copiar. Copia manualmente."
+
+msgid "Could not load product fields."
+msgstr "No se pudieron cargar los campos del producto."
+
+msgid "Critical issues"
+msgstr "Problemas críticos"
+
+msgid "Cryptocurrency"
+msgstr "Criptomoneda"
+
+msgid "Custom product ID"
+msgstr "ID de producto personalizado"
+
+msgid "Dashboard"
+msgstr "Escritorio"
+
+msgid "Date calendar"
+msgstr "Calendario de fechas"
+
+msgid "Description"
+msgstr "Descripción"
+
+msgid "Developed by"
+msgstr "Desarrollado por"
+
+msgid "Disabled"
+msgstr "Desactivado"
+
+msgid "Display settings"
+msgstr "Ajustes de visualización"
+
+msgid "Donate to the project"
+msgstr "Donar al proyecto"
+
+msgid "Donation is entirely optional and does not unlock paid features or change plugin functionality."
+msgstr "La donación es totalmente opcional y no desbloquea funciones de pago ni modifica la funcionalidad del plugin."
+
+msgid "Donation methods are not configured yet."
+msgstr "Los métodos de donación aún no están configurados."
+
+msgid "Download CSV report"
+msgstr "Descargar informe CSV"
+
+msgid "Edit link"
+msgstr "Editar enlace"
+
+msgid "Edit product"
+msgstr "Editar producto"
+
+msgid "Edit unavailable"
+msgstr "Edición no disponible"
+
+msgid "Enter a product SKU."
+msgstr "Introduce el SKU del producto."
+
+msgid "Enter a valid non-negative product price."
+msgstr "Introduce un precio de producto válido y no negativo."
+
+msgid "Enter a valid non-negative stock quantity for every variation."
+msgstr "Introduce una cantidad de inventario válida y no negativa para cada variación."
+
+msgid "Enter a valid non-negative stock quantity."
+msgstr "Introduce una cantidad de inventario válida y no negativa."
+
+msgid "Enter a valid variation price."
+msgstr "Introduce un precio de variación válido."
+
+msgid "Enter a valid weight for every listed variation."
+msgstr "Introduce un peso válido para cada variación de la lista."
+
+msgid "Enter a valid weight greater than zero."
+msgstr "Introduce un peso válido superior a cero."
+
+msgid "Every contribution, no matter the size, means a lot. Thank you for being part of this journey."
+msgstr "Cada aportación, por pequeña que sea, significa mucho. Gracias por formar parte de este proyecto."
+
+msgid "Featured image"
+msgstr "Imagen destacada"
+
+msgid "Filter by detected issue"
+msgstr "Filtrar por incidencia detectada"
+
+msgid "Gregorian"
+msgstr "Gregoriano"
+
+msgid "Health score"
+msgstr "Puntuación de salud"
+
+msgid "Healthy products"
+msgstr "Productos saludables"
+
+msgid "Help Shop Inspector grow"
+msgstr "Ayuda a que Shop Inspector siga creciendo"
+
+msgid "Hide edit fields"
+msgstr "Ocultar campos de edición"
+
+msgid "Important: send only the selected cryptocurrency using the exact network shown above. Transfers on the wrong network may be lost."
+msgstr "Importante: envía únicamente la criptomoneda seleccionada utilizando exactamente la red indicada arriba. Las transferencias realizadas a través de una red incorrecta pueden perderse."
+
+msgid "In stock"
+msgstr "En existencias"
+
+msgid "Invalid WooCommerce weight unit"
+msgstr "La unidad de peso de WooCommerce no es válida"
+
+msgid "Issue details"
+msgstr "Detalles de la incidencia"
+
+msgid "Issues"
+msgstr "Incidencias"
+
+msgid "Issues found"
+msgstr "Problemas encontrados"
+
+msgid "Last scan"
+msgstr "Último análisis"
+
+msgid "Leave empty in product templates to use the current product."
+msgstr "Déjalo vacío en las plantillas de producto para utilizar el producto actual."
+
+msgid "Loading detected fields..."
+msgstr "Cargando los campos detectados..."
+
+msgid "Loading product editor..."
+msgstr "Cargando el editor de productos..."
+
+msgid "Missing SKU"
+msgstr "Falta el SKU"
+
+msgid "Missing featured image"
+msgstr "Falta la imagen destacada"
+
+msgid "Missing full description"
+msgstr "Falta la descripción completa"
+
+msgid "Missing or invalid shipping weight"
+msgstr "Falta el peso de envío o no es válido"
+
+msgid "Missing shipping class"
+msgstr "Falta la clase de envío"
+
+msgid "Missing short description"
+msgstr "Falta la descripción corta"
+
+msgid "Network: %s"
+msgstr "Red: %s"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "No"
+msgstr "No"
+
+msgid "No active scan was found or it cannot be canceled."
+msgstr "No se ha encontrado ningún análisis activo o no se puede cancelar."
+
+msgid "No editable product fields were submitted."
+msgstr "No se han enviado campos de producto editables."
+
+msgid "No issues detected"
+msgstr "No se detectaron incidencias"
+
+msgid "No issues found."
+msgstr "No se encontraron incidencias."
+
+msgid "No matching variation can be edited in this panel."
+msgstr "No se puede editar ninguna variación coincidente desde este panel."
+
+msgid "No product changes were submitted."
+msgstr "No se han enviado cambios del producto."
+
+msgid "No product is available to display."
+msgstr "No hay ningún producto disponible para mostrar."
+
+msgid "No products match the filter."
+msgstr "Ningún producto coincide con el filtro."
+
+msgid "No report has been generated yet. Click \"Start new scan\" to begin."
+msgstr "Todavía no se ha generado ningún informe. Haz clic en \"Iniciar nuevo análisis\" para comenzar."
+
+msgid "No report yet"
+msgstr "Aún no hay informe"
+
+msgid "No shipping class"
+msgstr "Sin clase de envío"
+
+msgid "No valid price"
+msgstr "No hay un precio válido"
+
+msgid "No variation price changes were submitted."
+msgstr "No se han enviado cambios en los precios de las variaciones."
+
+msgid "No variation stock changes were submitted."
+msgstr "No se han enviado cambios en el inventario de las variaciones."
+
+msgid "No variation weight changes were submitted."
+msgstr "No se han enviado cambios en los pesos de las variaciones."
+
+msgid "Not scanned yet"
+msgstr "Aún no se ha analizado"
+
+msgid "One or more submitted fields cannot be edited here."
+msgstr "Uno o varios de los campos enviados no se pueden editar aquí."
+
+msgid "One or more variations have no valid price"
+msgstr "Una o varias variaciones no tienen un precio válido"
+
+msgid "Only when the store has shipping classes"
+msgstr "Solo cuando la tienda tenga clases de envío"
+
+msgid "Open WooCommerce settings"
+msgstr "Abrir ajustes de WooCommerce"
+
+msgid "Out of stock"
+msgstr "Agotado"
+
+msgid "Page {current} of {total}"
+msgstr "Página {current} de {total}"
+
+msgid "Preparing product scan..."
+msgstr "Preparando el análisis de productos..."
+
+msgid "Preparing..."
+msgstr "Preparando..."
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Price"
+msgstr "Precio"
+
+msgid "Product"
+msgstr "Producto"
+
+msgid "Product Scan Settings"
+msgstr "Ajustes del análisis de productos"
+
+msgid "Product categories are invalid."
+msgstr "Las categorías de producto no son válidas."
+
+msgid "Product categories could not be loaded."
+msgstr "No se pudieron cargar las categorías de producto."
+
+msgid "Product changes saved."
+msgstr "Se han guardado los cambios del producto."
+
+msgid "Product name"
+msgstr "Nombre del producto"
+
+msgid "Product report pages"
+msgstr "Páginas del informe de productos"
+
+msgid "Product scan completed."
+msgstr "El análisis de productos ha finalizado."
+
+msgid "Product text is invalid."
+msgstr "El texto del producto no es válido."
+
+msgid "Products in report"
+msgstr "Productos en el informe"
+
+msgid "Products that need shipping are reported when they have no shipping class. Stores that have not created any shipping class are never affected."
+msgstr "Los productos que requieren envío se incluyen en el informe cuando no tienen asignada una clase de envío. Las tiendas que no hayan creado ninguna clase de envío nunca se verán afectadas."
+
+msgid "QR code for %s"
+msgstr "Código QR de %s"
+
+msgid "QR could not be generated; copy the address instead."
+msgstr "No se ha podido generar el código QR; copia la dirección manualmente."
+
+msgid "Regular price"
+msgstr "Precio normal"
+
+msgid "Report actions"
+msgstr "Acciones del informe"
+
+msgid "Report is ready"
+msgstr "El informe está listo"
+
+msgid "Report summary"
+msgstr "Resumen del informe"
+
+msgid "Retry"
+msgstr "Reintentar"
+
+msgid "Rows per page"
+msgstr "Filas por página"
+
+msgid "Run a scan to download the report."
+msgstr "Ejecuta un análisis para descargar el informe."
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Sale price"
+msgstr "Precio rebajado"
+
+msgid "Save changes"
+msgstr "Guardar cambios"
+
+msgid "Save settings"
+msgstr "Guardar ajustes"
+
+msgid "Saving..."
+msgstr "Guardando..."
+
+msgid "Scan completed"
+msgstr "Análisis completado"
+
+msgid "Scan settings"
+msgstr "Ajustes del análisis"
+
+msgid "Scan status"
+msgstr "Estado del análisis"
+
+msgid "Scan your products to find missing data, pricing and content problems, and fix them right from this page."
+msgstr "Analiza tus productos para detectar datos que faltan y problemas de precios y contenido, y corrígelos directamente desde esta página."
+
+msgid "Scanning products"
+msgstr "Analizando productos"
+
+msgid "Search product name..."
+msgstr "Buscar nombre del producto..."
+
+msgid "Select a cryptocurrency to see its wallet and QR code."
+msgstr "Selecciona una criptomoneda para ver su dirección de cartera y su código QR."
+
+msgid "Select a valid product image."
+msgstr "Selecciona una imagen de producto válida."
+
+msgid "Select at least one product category."
+msgstr "Selecciona al menos una categoría de producto."
+
+msgid "Selected network"
+msgstr "Red seleccionada"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Settings saved successfully."
+msgstr "Los ajustes se han guardado correctamente."
+
+msgid "Shipping class"
+msgstr "Clase de envío"
+
+msgid "Shipping class check"
+msgstr "Comprobación de clase de envío"
+
+msgid "Shipping classes could not be loaded."
+msgstr "No se pudieron cargar las clases de envío."
+
+msgid "Shipping weight"
+msgstr "Peso de envío"
+
+msgid "Shop Inspector"
+msgstr "Inspector de tienda"
+
+msgid "Shop Inspector Product Health"
+msgstr "Salud de productos de Shop Inspector"
+
+msgid "Shop Inspector is built with care to make WooCommerce stores healthier. If it has saved you time or helped you improve your store, you can donate to its continued development."
+msgstr "Shop Inspector se ha creado con dedicación para mejorar la salud de las tiendas WooCommerce. Si te ha ahorrado tiempo o te ha ayudado a mejorar tu tienda, puedes contribuir a su desarrollo continuo."
+
+msgid "Shop Inspector sections"
+msgstr "Secciones de Shop Inspector"
+
+msgid "Short description"
+msgstr "Descripción corta"
+
+msgid "Show fields to fix"
+msgstr "Mostrar campos que deben corregirse"
+
+msgid "Show issues"
+msgstr "Mostrar incidencias"
+
+msgid "Solar Hijri (Jalali)"
+msgstr "Solar hégira (Yalalí)"
+
+msgid "Start new scan"
+msgstr "Iniciar un nuevo análisis"
+
+msgid "Stock"
+msgstr "Inventario"
+
+msgid "Stock quantity"
+msgstr "Cantidad en inventario"
+
+msgid "Stock status"
+msgstr "Estado del inventario"
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid "The first option checks every variation. The second option checks only published, purchasable variations."
+msgstr "La primera opción comprueba todas las variaciones. La segunda solo comprueba las variaciones publicadas y que se pueden comprar."
+
+msgid "The media library is unavailable. Reload the page and try again."
+msgstr "La biblioteca de medios no está disponible. Recarga la página e inténtalo de nuevo."
+
+msgid "The product ID is invalid."
+msgstr "El ID del producto no es válido."
+
+msgid "The product changes are invalid."
+msgstr "Los cambios del producto no son válidos."
+
+msgid "The product was saved, but its report could not be refreshed. Run the scan again."
+msgstr "El producto se ha guardado, pero no se ha podido actualizar su informe. Ejecuta el análisis de nuevo."
+
+msgid "The product was saved, but its report could not be saved. Run the scan again."
+msgstr "El producto se ha guardado, pero no se ha podido guardar su informe. Ejecuta el análisis de nuevo."
+
+msgid "The scan engine is unavailable."
+msgstr "El motor de análisis no está disponible."
+
+msgid "The scan page number is invalid."
+msgstr "El número de página del análisis no es válido."
+
+msgid "The scan was canceled."
+msgstr "El análisis se ha cancelado."
+
+msgid "This is a store-wide WooCommerce setting, not a product field."
+msgstr "Este es un ajuste global de WooCommerce para toda la tienda, no un campo del producto."
+
+msgid "To use Shop Inspector, install and activate WooCommerce first."
+msgstr "Para utilizar Shop Inspector, primero instala y activa WooCommerce."
+
+msgid "Uncategorized"
+msgstr "Sin categoría"
+
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+msgid "Variation price check"
+msgstr "Comprobación de precios de variaciones"
+
+msgid "Variation prices"
+msgstr "Precios de las variaciones"
+
+msgid "Variation prices are invalid."
+msgstr "Los precios de las variaciones no son válidos."
+
+msgid "Variation stock values are invalid."
+msgstr "Los valores de inventario de las variaciones no son válidos."
+
+msgid "Variation weights"
+msgstr "Pesos de las variaciones"
+
+msgid "Variation weights are invalid."
+msgstr "Los pesos de las variaciones no son válidos."
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "Wallet address"
+msgstr "Dirección de la cartera"
+
+msgid "Warnings"
+msgstr "Advertencias"
+
+msgid "Weight unit"
+msgstr "Unidad de peso"
+
+msgid "WooCommerce is not active."
+msgstr "WooCommerce no está activo."
+
+msgid "WooCommerce product quality inspector"
+msgstr "Inspector de calidad de productos de WooCommerce"
+
+msgid "Yes"
+msgstr "Sí"
+
+msgid "You cannot edit this product."
+msgstr "No puedes editar este producto."
+
+msgid "You do not have permission to edit products."
+msgstr "No tienes permiso para editar productos."
+
+msgid "You do not have permission."
+msgstr "No tienes permiso."
+
+msgid "products scanned"
+msgstr "productos analizados"
+
+msgid "{count} products"
+msgstr "{count} productos"
+
+msgid "← Back to dashboard"
+msgstr "← Volver al escritorio"
+
+
+msgid "Islamic Hijri (Lunar)"
+msgstr "Hégira islámica (lunar)"

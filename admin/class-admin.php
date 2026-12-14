@@ -21,6 +21,7 @@ class Shop_Inspector_Admin {
         if ( null === $paths ) {
             $paths = array(
                 'dashboard' => '<rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/>',
+                'help'      => '<circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.3 1.8c-1.1 1.1-1.9 1.3-1.9 3.2M12 17h.01"/>',
                 'settings'  => '<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
                 'scan'      => '<path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="11.5" cy="11.5" r="3.5"/><path d="M14.2 14.2L17 17"/>',
                 'download'  => '<path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 20h14"/>',
@@ -180,7 +181,27 @@ foreach ( $stored_results as $row ) {
             'nonce'   => wp_create_nonce( 'shop_inspector_admin_nonce' ),
             'results' => $results,
             'locale'  => str_replace( '_', '-', get_user_locale() ),
+            'userId'  => get_current_user_id(),
             'strings' => array(
+                'tourTitle' => __( 'Welcome to Shop Inspector', 'shop-inspector-for-woocommerce' ),
+                'tourIntro' => __( 'Take a quick tour to learn the main areas of the module.', 'shop-inspector-for-woocommerce' ),
+                'tourNext' => __( 'Next', 'shop-inspector-for-woocommerce' ),
+                'tourPrevious' => __( 'Previous', 'shop-inspector-for-woocommerce' ),
+                'tourFinish' => __( 'Finish', 'shop-inspector-for-woocommerce' ),
+                'tourSkip' => __( 'Skip tour', 'shop-inspector-for-woocommerce' ),
+                'tourHelp' => __( 'Module guide', 'shop-inspector-for-woocommerce' ),
+                'tourStep' => __( 'Step {current} of {total}', 'shop-inspector-for-woocommerce' ),
+                'tourDashboardTitle' => __( 'Dashboard overview', 'shop-inspector-for-woocommerce' ),
+                'tourDashboardText' => __( 'Use these tabs to switch between the dashboard and scan settings.', 'shop-inspector-for-woocommerce' ),
+                'tourScanTitle' => __( 'Start a product scan', 'shop-inspector-for-woocommerce' ),
+                'tourScanText' => __( 'Start a scan to inspect your WooCommerce products and build a quality report.', 'shop-inspector-for-woocommerce' ),
+                'tourStatsTitle' => __( 'Store health summary', 'shop-inspector-for-woocommerce' ),
+                'tourStatsText' => __( 'Review the average health score and the number of critical issues, warnings, and healthy products.', 'shop-inspector-for-woocommerce' ),
+                'tourResultsTitle' => __( 'Issue details and filters', 'shop-inspector-for-woocommerce' ),
+                'tourResultsText' => __( 'Search products, filter detected issues, review health scores, and open products to fix them.', 'shop-inspector-for-woocommerce' ),
+                'tourReportsTitle' => __( 'Reports and scan status', 'shop-inspector-for-woocommerce' ),
+                'tourReportsText' => __( 'Download the report and check when the latest scan was performed.', 'shop-inspector-for-woocommerce' ),
+
                 'starting' => __( 'Preparing product scan...', 'shop-inspector-for-woocommerce' ),
                 'progress' => __( 'Scanning products', 'shop-inspector-for-woocommerce' ),
                 'done'     => __( 'Product scan completed.', 'shop-inspector-for-woocommerce' ),
@@ -287,6 +308,9 @@ $total = count( $rows );
                     <nav class="si-tabs" aria-label="<?php echo esc_attr__( 'Shop Inspector sections', 'shop-inspector-for-woocommerce' ); ?>">
                     <a class="<?php echo 'dashboard' === $tab ? 'active' : ''; ?>" href="<?php echo esc_url( admin_url( 'admin.php?page=shop-inspector' ) ); ?>"<?php echo 'dashboard' === $tab ? ' aria-current="page"' : ''; ?>><?php self::render_icon( 'dashboard' ); ?><?php echo esc_html__( 'Dashboard', 'shop-inspector-for-woocommerce' ); ?></a>
                     <a class="<?php echo 'settings' === $tab ? 'active' : ''; ?>" href="<?php echo esc_url( admin_url( 'admin.php?page=shop-inspector&tab=settings' ) ); ?>"<?php echo 'settings' === $tab ? ' aria-current="page"' : ''; ?>><?php self::render_icon( 'settings' ); ?><?php echo esc_html__( 'Settings', 'shop-inspector-for-woocommerce' ); ?></a>
+                    <?php if ( 'dashboard' === $tab ) : ?>
+                    <button type="button" class="si-tour-launcher" id="si-tour-launcher" aria-haspopup="dialog"><?php self::render_icon( 'help' ); ?><?php echo esc_html__( 'Module guide', 'shop-inspector-for-woocommerce' ); ?></button>
+                    <?php endif; ?>
                     </nav>
                     <a class="si-donate-button" href="<?php echo esc_url( admin_url( 'admin.php?page=shop-inspector&tab=donate' ) ); ?>">
                         <?php self::render_icon( 'donate' ); ?>
@@ -295,6 +319,18 @@ $total = count( $rows );
                 </div>
                 <span class="si-header-mascot" aria-hidden="true"></span>
             </header>
+            <?php if ( 'dashboard' === $tab ) : ?>
+            <div class="si-tour-overlay" id="si-tour-overlay" hidden>
+                <div class="si-tour-card" role="dialog" aria-modal="true" aria-labelledby="si-tour-title" aria-describedby="si-tour-description">
+                    <button type="button" class="si-tour-close" id="si-tour-close" aria-label="<?php echo esc_attr__( 'Close', 'shop-inspector-for-woocommerce' ); ?>">&times;</button>
+                    <span class="si-tour-count" id="si-tour-count"></span>
+                    <h2 id="si-tour-title"></h2><p id="si-tour-description"></p>
+                    <div class="si-tour-progress"><span id="si-tour-progress"></span></div>
+                    <div class="si-tour-actions"><button type="button" class="button" id="si-tour-prev"></button><button type="button" class="button button-primary" id="si-tour-next"></button></div>
+                    <button type="button" class="si-tour-skip" id="si-tour-skip"></button>
+                </div>
+            </div>
+            <?php endif; ?>
             <?php if ( 'settings' === $tab ) : ?>
                 <?php $this->render_settings(); ?>
             <?php elseif ( 'donate' === $tab ) : ?>
@@ -474,15 +510,15 @@ $total = count( $rows );
 
     private function render_settings() {
         $mode = get_option( 'shop_inspector_variation_check_mode', 'all' );
-        $calendar = get_option( 'shop_inspector_date_calendar', 'gregorian' );
+        $calendar = shop_inspector_get_date_calendar();
+        $shipping_check = get_option( 'shop_inspector_shipping_class_check', 'auto' );
 
+        if ( ! in_array( $shipping_check, array( 'auto', 'off' ), true ) ) {
+            $shipping_check = 'auto';
+        }
         if ( ! in_array( $mode, array( 'all', 'purchasable' ), true ) ) {
             $mode = 'all';
         }
-        if ( ! in_array( $calendar, array( 'gregorian', 'jalali' ), true ) ) {
-            $calendar = 'gregorian';
-        }
-
         // phpcs:disable WordPress.Security.NonceVerification.Recommended -- This read-only flag only displays a post-redirect notice.
         $saved = isset( $_GET['settings_saved'] ) &&
             is_string( $_GET['settings_saved'] ) &&
@@ -491,7 +527,7 @@ $total = count( $rows );
         ?>
         <section class="si-panel">
             <h2><?php self::render_icon( 'settings' ); ?><?php echo esc_html__( 'Product Scan Settings', 'shop-inspector-for-woocommerce' ); ?></h2>
-            <p><?php echo esc_html__( 'Choose how variation prices are checked.', 'shop-inspector-for-woocommerce' ); ?></p>
+            <p><?php echo esc_html__( 'Choose how products are checked.', 'shop-inspector-for-woocommerce' ); ?></p>
 
             <?php if ( $saved ) : ?>
                 <div class="notice notice-success inline">
@@ -512,6 +548,7 @@ $total = count( $rows );
                             <select name="date_calendar" id="si-date-calendar">
                                 <option value="gregorian" <?php selected( $calendar, 'gregorian' ); ?>><?php echo esc_html__( 'Gregorian', 'shop-inspector-for-woocommerce' ); ?></option>
                                 <option value="jalali" <?php selected( $calendar, 'jalali' ); ?>><?php echo esc_html__( 'Solar Hijri (Jalali)', 'shop-inspector-for-woocommerce' ); ?></option>
+                                <option value="islamic" <?php selected( $calendar, 'islamic' ); ?>><?php echo esc_html__( 'Islamic Hijri (Lunar)', 'shop-inspector-for-woocommerce' ); ?></option>
                             </select>
                             <p class="description">
                                 <?php echo esc_html__( 'Choose the calendar used for the latest scan date and CSV filenames. Site-local time is preserved.', 'shop-inspector-for-woocommerce' ); ?>
@@ -536,6 +573,20 @@ $total = count( $rows );
                             </p>
                         </td>
                     </tr>
+                    <tr>
+                        <th scope="row">
+                            <label for="si-shipping-class-check"><?php echo esc_html__( 'Shipping class check', 'shop-inspector-for-woocommerce' ); ?></label>
+                        </th>
+                        <td>
+                            <select name="shipping_class_check" id="si-shipping-class-check">
+                                <option value="auto" <?php selected( $shipping_check, 'auto' ); ?>><?php echo esc_html__( 'Only when the store has shipping classes', 'shop-inspector-for-woocommerce' ); ?></option>
+                                <option value="off" <?php selected( $shipping_check, 'off' ); ?>><?php echo esc_html__( 'Disabled', 'shop-inspector-for-woocommerce' ); ?></option>
+                            </select>
+                            <p class="description">
+                                <?php echo esc_html__( 'Products that need shipping are reported when they have no shipping class. Stores that have not created any shipping class are never affected.', 'shop-inspector-for-woocommerce' ); ?>
+                            </p>
+                        </td>
+                    </tr>
                 </table>
 
                 <?php submit_button( __( 'Save settings', 'shop-inspector-for-woocommerce' ) ); ?>
@@ -546,7 +597,7 @@ $total = count( $rows );
 
     public function save_settings() {
         if ( ! current_user_can( 'manage_woocommerce' ) ) {
-            wp_die( 'You do not have permission.', '', array( 'response' => 403 ) );
+            wp_die( esc_html__( 'You do not have permission.', 'shop-inspector-for-woocommerce' ), '', array( 'response' => 403 ) );
         }
 
         check_admin_referer( 'shop_inspector_save_settings' );
@@ -558,17 +609,25 @@ $total = count( $rows );
         $calendar = isset( $_POST['date_calendar'] ) &&
             is_string( $_POST['date_calendar'] )
             ? sanitize_key( wp_unslash( $_POST['date_calendar'] ) )
-            : 'gregorian';
+            : shop_inspector_get_default_date_calendar();
+        $shipping_check = isset( $_POST['shipping_class_check'] ) &&
+            is_string( $_POST['shipping_class_check'] )
+            ? sanitize_key( wp_unslash( $_POST['shipping_class_check'] ) )
+            : 'auto';
 
+        if ( ! in_array( $shipping_check, array( 'auto', 'off' ), true ) ) {
+            $shipping_check = 'auto';
+        }
         if ( ! in_array( $mode, array( 'all', 'purchasable' ), true ) ) {
             $mode = 'all';
         }
-        if ( ! in_array( $calendar, array( 'gregorian', 'jalali' ), true ) ) {
-            $calendar = 'gregorian';
+        if ( ! in_array( $calendar, array( 'gregorian', 'jalali', 'islamic' ), true ) ) {
+            $calendar = shop_inspector_get_default_date_calendar();
         }
-
         update_option( 'shop_inspector_variation_check_mode', $mode, false );
         update_option( 'shop_inspector_date_calendar', $calendar, false );
+        update_option( 'shop_inspector_date_calendar_customized', '1', false );
+        update_option( 'shop_inspector_shipping_class_check', $shipping_check, false );
 
         wp_safe_redirect(
             admin_url( 'admin.php?page=shop-inspector&tab=settings&settings_saved=1' )

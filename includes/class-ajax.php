@@ -153,6 +153,39 @@ class Shop_Inspector_Ajax {
             );
         }
 
+        if ( in_array( 'shipping_class', $issue_codes, true ) ) {
+            $shipping_classes = get_terms(
+                array(
+                    'taxonomy'   => 'product_shipping_class',
+                    'hide_empty' => false,
+                    'orderby'    => 'name',
+                    'order'      => 'ASC',
+                )
+            );
+
+            if ( is_wp_error( $shipping_classes ) ) {
+                wp_send_json_error(
+                    array( 'message' => __( 'Shipping classes could not be loaded.', 'shop-inspector-for-woocommerce' ) ),
+                    500
+                );
+            }
+
+            $fields['shipping_class'] = array(
+                'label'       => __( 'Shipping class', 'shop-inspector-for-woocommerce' ),
+                'none_label'  => __( 'No shipping class', 'shop-inspector-for-woocommerce' ),
+                'selected_id' => (int) $product->get_shipping_class_id(),
+                'terms'       => array_map(
+                    static function ( $term ) {
+                        return array(
+                            'id'   => (int) $term->term_id,
+                            'name' => $term->name,
+                        );
+                    },
+                    $shipping_classes
+                ),
+            );
+        }
+
         if ( in_array( 'stock', $issue_codes, true ) ) {
             $fields['stock'] = array(
                 'label'          => __( 'Stock', 'shop-inspector-for-woocommerce' ),
@@ -245,6 +278,9 @@ class Shop_Inspector_Ajax {
             }
             if ( isset( $clean_fields['category_ids'] ) ) {
                 $product->set_category_ids( $clean_fields['category_ids'] );
+            }
+            if ( isset( $clean_fields['shipping_class_id'] ) ) {
+                $product->set_shipping_class_id( $clean_fields['shipping_class_id'] );
             }
             if ( isset( $clean_fields['stock_quantity'] ) ) {
                 $product->set_stock_quantity( $clean_fields['stock_quantity'] );
@@ -460,6 +496,9 @@ class Shop_Inspector_Ajax {
         if ( in_array( 'category', $issue_codes, true ) ) {
             $allowed[] = 'category_ids';
         }
+        if ( in_array( 'shipping_class', $issue_codes, true ) ) {
+            $allowed[] = 'shipping_class_id';
+        }
         if ( in_array( 'stock', $issue_codes, true ) ) {
             $allowed[] = $product->is_type( 'variable' ) && $this->get_invalid_variations( $product, 'stock' )
                 ? 'variation_stock'
@@ -631,6 +670,17 @@ class Shop_Inspector_Ajax {
             $clean['category_ids'] = array_values( array_unique( $category_ids ) );
         }
 
+        if ( isset( $fields['shipping_class_id'] ) ) {
+            if ( ! is_string( $fields['shipping_class_id'] ) || ! preg_match( '/^[1-9][0-9]*$/D', $fields['shipping_class_id'] ) ) {
+                return new WP_Error( 'shop_inspector_invalid_shipping_class', __( 'Choose a valid shipping class.', 'shop-inspector-for-woocommerce' ) );
+            }
+            $shipping_class_id = absint( $fields['shipping_class_id'] );
+            if ( ! term_exists( $shipping_class_id, 'product_shipping_class' ) ) {
+                return new WP_Error( 'shop_inspector_invalid_shipping_class', __( 'A selected shipping class does not exist.', 'shop-inspector-for-woocommerce' ) );
+            }
+            $clean['shipping_class_id'] = $shipping_class_id;
+        }
+
         if ( isset( $fields['stock_quantity'] ) ) {
             $quantity = $fields['stock_quantity'];
             if ( ! is_string( $quantity ) || ! preg_match( '/^[0-9]+$/D', $quantity ) ) {
@@ -777,14 +827,14 @@ class Shop_Inspector_Ajax {
 
         if ( ! current_user_can( 'manage_woocommerce' ) ) {
             wp_send_json_error(
-                array( 'message' => 'You do not have permission.' ),
+                array( 'message' => __( 'You do not have permission.', 'shop-inspector-for-woocommerce' ) ),
                 403
             );
         }
 
         if ( ! class_exists( 'Shop_Inspector_Scanner' ) ) {
             wp_send_json_error(
-                array( 'message' => 'The scan engine is unavailable.' ),
+                array( 'message' => __( 'The scan engine is unavailable.', 'shop-inspector-for-woocommerce' ) ),
                 500
             );
         }
@@ -797,7 +847,7 @@ class Shop_Inspector_Ajax {
         } catch ( Throwable $error ) {
 
             wp_send_json_error(
-                array( 'message' => 'An internal error occurred while starting the scan.' ),
+                array( 'message' => __( 'An internal error occurred while starting the scan.', 'shop-inspector-for-woocommerce' ) ),
                 500
             );
         }
@@ -835,14 +885,14 @@ class Shop_Inspector_Ajax {
 
         if ( ! current_user_can( 'manage_woocommerce' ) ) {
             wp_send_json_error(
-                array( 'message' => 'You do not have permission.' ),
+                array( 'message' => __( 'You do not have permission.', 'shop-inspector-for-woocommerce' ) ),
                 403
             );
         }
 
         if ( ! class_exists( 'Shop_Inspector_Scanner' ) ) {
             wp_send_json_error(
-                array( 'message' => 'The scan engine is unavailable.' ),
+                array( 'message' => __( 'The scan engine is unavailable.', 'shop-inspector-for-woocommerce' ) ),
                 500
             );
         }
@@ -866,7 +916,7 @@ class Shop_Inspector_Ajax {
         } catch ( Throwable $error ) {
 
             wp_send_json_error(
-                array( 'message' => 'An internal error occurred while canceling the scan.' ),
+                array( 'message' => __( 'An internal error occurred while canceling the scan.', 'shop-inspector-for-woocommerce' ) ),
                 500
             );
         }
@@ -874,14 +924,14 @@ class Shop_Inspector_Ajax {
         if ( ! $aborted ) {
             wp_send_json_error(
                 array(
-                    'message' => 'No active scan was found or it cannot be canceled.',
+                    'message' => __( 'No active scan was found or it cannot be canceled.', 'shop-inspector-for-woocommerce' ),
                 ),
                 409
             );
         }
 
         wp_send_json_success(
-            array( 'message' => 'The scan was canceled.' )
+            array( 'message' => __( 'The scan was canceled.', 'shop-inspector-for-woocommerce' ) )
         );
     }
 
@@ -894,14 +944,14 @@ class Shop_Inspector_Ajax {
 
         if ( ! current_user_can( 'manage_woocommerce' ) ) {
             wp_send_json_error(
-                array( 'message' => 'You do not have permission.' ),
+                array( 'message' => __( 'You do not have permission.', 'shop-inspector-for-woocommerce' ) ),
                 403
             );
         }
 
         if ( ! class_exists( 'Shop_Inspector_Scanner' ) ) {
             wp_send_json_error(
-                array( 'message' => 'The scan engine is unavailable.' ),
+                array( 'message' => __( 'The scan engine is unavailable.', 'shop-inspector-for-woocommerce' ) ),
                 500
             );
         }
@@ -912,7 +962,7 @@ class Shop_Inspector_Ajax {
             ! is_string( $_POST['page'] )
         ) {
             wp_send_json_error(
-                array( 'message' => 'The scan page number is invalid.' ),
+                array( 'message' => __( 'The scan page number is invalid.', 'shop-inspector-for-woocommerce' ) ),
                 400
             );
         }
@@ -926,7 +976,7 @@ class Shop_Inspector_Ajax {
             ! preg_match( '/^[0-9]+$/D', $raw_page )
         ) {
             wp_send_json_error(
-                array( 'message' => 'The scan page number is invalid.' ),
+                array( 'message' => __( 'The scan page number is invalid.', 'shop-inspector-for-woocommerce' ) ),
                 400
             );
         }
@@ -935,7 +985,7 @@ class Shop_Inspector_Ajax {
 
         if ( $page < 1 || $page > 100000 ) {
             wp_send_json_error(
-                array( 'message' => 'The scan page number is invalid.' ),
+                array( 'message' => __( 'The scan page number is invalid.', 'shop-inspector-for-woocommerce' ) ),
                 400
             );
         }
@@ -969,7 +1019,7 @@ class Shop_Inspector_Ajax {
 
             wp_send_json_error(
                 array(
-                    'message' => 'An internal error occurred while scanning products.',
+                    'message' => __( 'An internal error occurred while scanning products.', 'shop-inspector-for-woocommerce' ),
                 ),
                 500
             );

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Shop Inspector for WooCommerce
  * Description: Inspect WooCommerce product quality, surface catalog issues, and improve product health scores.
- * Version: 1.5.09.38
+ * Version: 1.5.09.62
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -15,7 +15,7 @@
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'SHOP_INSPECTOR_VERSION', '1.5.09.38' );
+define( 'SHOP_INSPECTOR_VERSION', '1.5.09.62' );
 define( 'SHOP_INSPECTOR_FILE', __FILE__ );
 define( 'SHOP_INSPECTOR_PATH', plugin_dir_path( __FILE__ ) );
 define( 'SHOP_INSPECTOR_URL', plugin_dir_url( __FILE__ ) );
@@ -94,6 +94,97 @@ function shop_inspector_gregorian_to_jalali( $year, $month, $day ) {
     return array( $jy, $jm, $jd );
 }
 
+/**
+ * Convert a Gregorian date to the tabular Islamic civil calendar.
+ *
+ * @param int $year  Gregorian year.
+ * @param int $month Gregorian month.
+ * @param int $day   Gregorian day.
+ * @return array
+ */
+function shop_inspector_gregorian_to_islamic( $year, $month, $day ) {
+    $a  = (int) floor( ( 14 - $month ) / 12 );
+    $y  = $year + 4800 - $a;
+    $m  = $month + ( 12 * $a ) - 3;
+    $jd = $day + (int) floor( ( 153 * $m + 2 ) / 5 ) + ( 365 * $y ) +
+        (int) floor( $y / 4 ) - (int) floor( $y / 100 ) +
+        (int) floor( $y / 400 ) - 32045;
+
+    $islamic_year = (int) floor( ( 30 * ( $jd - 1948440 ) + 10646 ) / 10631 );
+    $islamic_to_jd = function( $iy, $im, $id ) {
+        return $id + (int) ceil( 29.5 * ( $im - 1 ) ) +
+            ( $iy - 1 ) * 354 + (int) floor( ( 3 + 11 * $iy ) / 30 ) + 1948439;
+    };
+
+    $islamic_month = (int) min(
+        12,
+        max( 1, ceil( ( $jd - 29 - $islamic_to_jd( $islamic_year, 1, 1 ) ) / 29.5 ) + 1 )
+    );
+    $islamic_day = $jd - $islamic_to_jd( $islamic_year, $islamic_month, 1 ) + 1;
+
+    while ( $islamic_day < 1 && $islamic_month > 1 ) {
+        $islamic_month--;
+        $islamic_day = $jd - $islamic_to_jd( $islamic_year, $islamic_month, 1 ) + 1;
+    }
+    while ( $islamic_month < 12 && $islamic_day > 30 ) {
+        $islamic_month++;
+        $islamic_day = $jd - $islamic_to_jd( $islamic_year, $islamic_month, 1 ) + 1;
+    }
+
+    return array( $islamic_year, $islamic_month, (int) $islamic_day );
+}
+
+/**
+ * Format an Islamic date using Umm al-Qura when PHP Intl is available.
+ *
+ * @param int $year  Gregorian year.
+ * @param int $month Gregorian month.
+ * @param int $day   Gregorian day.
+ * @return string
+ */
+function shop_inspector_format_islamic_date( $year, $month, $day ) {
+    if ( class_exists( 'IntlDateFormatter' ) ) {
+        $formatter = new IntlDateFormatter(
+            'en_US@calendar=islamic-umalqura',
+            IntlDateFormatter::NONE,
+            IntlDateFormatter::NONE,
+            'UTC',
+            IntlDateFormatter::TRADITIONAL,
+            'yyyy/MM/dd'
+        );
+        $timestamp = gmmktime( 0, 0, 0, $month, $day, $year );
+        $formatted = $formatter->format( $timestamp );
+        if ( false !== $formatted ) {
+            return $formatted;
+        }
+    }
+
+    $islamic = shop_inspector_gregorian_to_islamic( $year, $month, $day );
+    return sprintf( '%04d/%02d/%02d', $islamic[0], $islamic[1], $islamic[2] );
+}
+
+function shop_inspector_get_default_date_calendar() {
+    $locale = function_exists( 'determine_locale' )
+        ? determine_locale()
+        : ( function_exists( 'get_locale' ) ? get_locale() : 'en_US' );
+
+    return 1 === preg_match( '/^fa(?:_|$)/', $locale ) ? 'jalali' : 'gregorian';
+}
+
+function shop_inspector_get_date_calendar() {
+    $calendar = get_option( 'shop_inspector_date_calendar', false );
+    $customized = '1' === get_option( 'shop_inspector_date_calendar_customized', '0' );
+    if ( $customized && in_array( $calendar, array( 'gregorian', 'jalali', 'islamic' ), true ) ) {
+        return $calendar;
+    }
+
+    if ( in_array( $calendar, array( 'jalali', 'islamic' ), true ) ) {
+        return $calendar;
+    }
+
+    return shop_inspector_get_default_date_calendar();
+}
+
 function shop_inspector_format_datetime( $value, $include_time = true ) {
     $value = is_string( $value ) ? trim( $value ) : '';
     if ( '' === $value ) {
@@ -114,9 +205,12 @@ function shop_inspector_format_datetime( $value, $include_time = true ) {
     }
 
     $date = sprintf( '%04d-%02d-%02d', $year, $month, $day );
-    if ( 'jalali' === get_option( 'shop_inspector_date_calendar', 'gregorian' ) ) {
+    $calendar = shop_inspector_get_date_calendar();
+    if ( 'jalali' === $calendar ) {
         $jalali = shop_inspector_gregorian_to_jalali( $year, $month, $day );
         $date   = sprintf( '%04d/%02d/%02d', $jalali[0], $jalali[1], $jalali[2] );
+    } elseif ( 'islamic' === $calendar ) {
+        $date = shop_inspector_format_islamic_date( $year, $month, $day );
     }
 
     if ( ! $include_time || empty( $matches[4] ) ) {
@@ -150,4 +244,12 @@ add_action( 'before_woocommerce_init', function () {
 
 add_action( 'plugins_loaded', function () {
     Shop_Inspector_Plugin::instance()->run();
+} );
+
+add_action( 'init', function () {
+    load_plugin_textdomain(
+        'shop-inspector-for-woocommerce',
+        false,
+        dirname( plugin_basename( SHOP_INSPECTOR_FILE ) ) . '/languages'
+    );
 } );

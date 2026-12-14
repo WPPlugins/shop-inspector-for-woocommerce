@@ -1,0 +1,649 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.54\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: shop-inspector-for-woocommerce\n"
+
+msgid "A friendly Shop Inspector mascot holding a heart and magnifying glass"
+msgstr "تميمة ودودة لمفتش المتجر تحمل قلبًا وعدسة مكبرة"
+
+msgid "A little donation goes a long way"
+msgstr "حتى التبرع البسيط يُحدث فرقًا كبيرًا"
+
+msgid "A selected product category does not exist."
+msgstr "فئة المنتج المحددة غير موجودة."
+
+msgid "A selected shipping class does not exist."
+msgstr "فئة الشحن المحددة غير موجودة."
+
+msgid "A variation cannot be edited."
+msgstr "لا يمكن تحرير هذا النوع من المنتج."
+
+msgid "A variation price cannot be edited."
+msgstr "لا يمكن تحرير سعر نوع المنتج."
+
+msgid "A variation stock value cannot be edited."
+msgstr "لا يمكن تحرير قيمة مخزون نوع المنتج."
+
+msgid "Access denied"
+msgstr "تم رفض الوصول"
+
+msgid "Action"
+msgstr "الإجراء"
+
+msgid "Address copied."
+msgstr "تم نسخ العنوان."
+
+msgid "All issue types"
+msgstr "جميع أنواع المشكلات"
+
+msgid "An error occurred while scanning."
+msgstr "حدث خطأ أثناء الفحص."
+
+msgid "An internal error occurred while canceling the scan."
+msgstr "حدث خطأ داخلي أثناء إلغاء الفحص."
+
+msgid "An internal error occurred while scanning products."
+msgstr "حدث خطأ داخلي أثناء فحص المنتجات."
+
+msgid "An internal error occurred while starting the scan."
+msgstr "حدث خطأ داخلي أثناء بدء الفحص."
+
+msgid "Available on backorder"
+msgstr "متاح للطلب المسبق"
+
+msgid "Average health score"
+msgstr "متوسط درجة الصحة"
+
+msgid "Categories"
+msgstr "الفئات"
+
+msgid "Check all variations"
+msgstr "فحص جميع الأنواع"
+
+msgid "Check purchasable variations only"
+msgstr "فحص الأنواع المتاحة للشراء فقط"
+
+msgid "Check your store quality!"
+msgstr "تحقق من جودة متجرك!"
+
+msgid "Choose a product image"
+msgstr "اختر صورة المنتج"
+
+msgid "Choose a valid shipping class."
+msgstr "اختر فئة شحن صالحة."
+
+msgid "Choose a valid stock status for every variation."
+msgstr "اختر حالة مخزون صالحة لكل نوع من أنواع المنتج."
+
+msgid "Choose a valid stock status."
+msgstr "اختر حالة مخزون صالحة."
+
+msgid "Choose how products are checked."
+msgstr "اختر كيفية فحص المنتجات."
+
+msgid "Choose how to donate"
+msgstr "اختر طريقة التبرع"
+
+msgid "Choose image"
+msgstr "اختر صورة"
+
+msgid "Choose the calendar used for the latest scan date and CSV filenames. Site-local time is preserved."
+msgstr "اختر التقويم المستخدم لتاريخ آخر فحص وأسماء ملفات CSV. يتم الحفاظ على توقيت الموقع المحلي."
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "Welcome to Shop Inspector"
+msgstr "مرحبًا بك في مفتش المتجر"
+
+msgid "Take a quick tour to learn the main areas of the module."
+msgstr "ابدأ جولة سريعة للتعرف على الأقسام الرئيسية للإضافة."
+
+msgid "Finish"
+msgstr "إنهاء"
+
+msgid "Skip tour"
+msgstr "تخطي الجولة"
+
+msgid "Module guide"
+msgstr "دليل الإضافة"
+
+msgid "Step {current} of {total}"
+msgstr "الخطوة {current} من {total}"
+
+msgid "Dashboard overview"
+msgstr "نظرة عامة على لوحة التحكم"
+
+msgid "Use these tabs to switch between the dashboard and scan settings."
+msgstr "استخدم هذه علامات التبويب للتنقل بين لوحة التحكم وإعدادات الفحص."
+
+msgid "Start a product scan"
+msgstr "بدء فحص المنتجات"
+
+msgid "Start a scan to inspect your WooCommerce products and build a quality report."
+msgstr "ابدأ فحصًا لمراجعة منتجات WooCommerce وإنشاء تقرير الجودة."
+
+msgid "Store health summary"
+msgstr "ملخص صحة المتجر"
+
+msgid "Review the average health score and the number of critical issues, warnings, and healthy products."
+msgstr "راجع متوسط درجة الصحة وعدد المشاكل الحرجة والتحذيرات والمنتجات السليمة."
+
+msgid "Issue details and filters"
+msgstr "تفاصيل المشاكل وعوامل التصفية"
+
+msgid "Search products, filter detected issues, review health scores, and open products to fix them."
+msgstr "ابحث في المنتجات، وصَفِّ المشاكل المكتشفة، وراجع درجات الصحة، وافتح المنتجات لإصلاحها."
+
+msgid "Reports and scan status"
+msgstr "التقارير وحالة الفحص"
+
+msgid "Download the report and check when the latest scan was performed."
+msgstr "نزّل التقرير وتحقق من موعد إجراء آخر فحص."
+
+msgid "Continue to secure payment"
+msgstr "المتابعة إلى الدفع الآمن"
+
+msgid "Copy wallet address"
+msgstr "نسخ عنوان المحفظة"
+
+msgid "Could not copy. Please copy manually."
+msgstr "تعذر النسخ. يُرجى النسخ يدويًا."
+
+msgid "Could not load product fields."
+msgstr "تعذر تحميل حقول المنتج."
+
+msgid "Critical issues"
+msgstr "المشكلات الحرجة"
+
+msgid "Cryptocurrency"
+msgstr "العملة الرقمية"
+
+msgid "Custom product ID"
+msgstr "معرّف المنتج المخصص"
+
+msgid "Dashboard"
+msgstr "لوحة التحكم"
+
+msgid "Date calendar"
+msgstr "تقويم التاريخ"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "Developed by"
+msgstr "تطوير"
+
+msgid "Disabled"
+msgstr "معطّل"
+
+msgid "Display settings"
+msgstr "إعدادات العرض"
+
+msgid "Donate to the project"
+msgstr "تبرع للمشروع"
+
+msgid "Donation is entirely optional and does not unlock paid features or change plugin functionality."
+msgstr "التبرع اختياري تمامًا، ولا يتيح ميزات مدفوعة أو يغيّر وظائف الإضافة."
+
+msgid "Donation methods are not configured yet."
+msgstr "لم يتم إعداد طرق التبرع بعد."
+
+msgid "Download CSV report"
+msgstr "تنزيل تقرير CSV"
+
+msgid "Edit link"
+msgstr "رابط التحرير"
+
+msgid "Edit product"
+msgstr "تحرير المنتج"
+
+msgid "Edit unavailable"
+msgstr "التحرير غير متاح"
+
+msgid "Enter a product SKU."
+msgstr "أدخل رمز SKU للمنتج."
+
+msgid "Enter a valid non-negative product price."
+msgstr "أدخل سعرًا صالحًا للمنتج لا يقل عن صفر."
+
+msgid "Enter a valid non-negative stock quantity for every variation."
+msgstr "أدخل كمية مخزون صالحة لا تقل عن صفر لكل نوع من أنواع المنتج."
+
+msgid "Enter a valid non-negative stock quantity."
+msgstr "أدخل كمية مخزون صالحة لا تقل عن صفر."
+
+msgid "Enter a valid variation price."
+msgstr "أدخل سعرًا صالحًا لنوع المنتج."
+
+msgid "Enter a valid weight for every listed variation."
+msgstr "أدخل وزنًا صالحًا لكل نوع مدرج من أنواع المنتج."
+
+msgid "Enter a valid weight greater than zero."
+msgstr "أدخل وزنًا صالحًا أكبر من صفر."
+
+msgid "Every contribution, no matter the size, means a lot. Thank you for being part of this journey."
+msgstr "كل مساهمة، مهما كان حجمها، تعني لنا الكثير. شكرًا لكونك جزءًا من هذه الرحلة."
+
+msgid "Featured image"
+msgstr "الصورة البارزة"
+
+msgid "Filter by detected issue"
+msgstr "التصفية حسب المشكلة المكتشفة"
+
+msgid "Gregorian"
+msgstr "ميلادي"
+
+msgid "Health score"
+msgstr "درجة الصحة"
+
+msgid "Healthy products"
+msgstr "المنتجات السليمة"
+
+msgid "Help Shop Inspector grow"
+msgstr "ساهم في نمو Shop Inspector"
+
+msgid "Hide edit fields"
+msgstr "إخفاء حقول التحرير"
+
+msgid "Important: send only the selected cryptocurrency using the exact network shown above. Transfers on the wrong network may be lost."
+msgstr "مهم: أرسل العملة الرقمية المحددة فقط باستخدام الشبكة الموضحة أعلاه تمامًا. قد تُفقد التحويلات التي تتم عبر شبكة خاطئة."
+
+msgid "In stock"
+msgstr "متوفر بالمخزون"
+
+msgid "Invalid WooCommerce weight unit"
+msgstr "وحدة وزن WooCommerce غير صالحة"
+
+msgid "Issue details"
+msgstr "تفاصيل المشكلة"
+
+msgid "Issues"
+msgstr "المشكلات"
+
+msgid "Issues found"
+msgstr "المشكلات المكتشفة"
+
+msgid "Last scan"
+msgstr "آخر فحص"
+
+msgid "Leave empty in product templates to use the current product."
+msgstr "اتركه فارغًا في قوالب المنتجات لاستخدام المنتج الحالي."
+
+msgid "Loading detected fields..."
+msgstr "جارٍ تحميل الحقول المكتشفة..."
+
+msgid "Loading product editor..."
+msgstr "جارٍ تحميل محرر المنتج..."
+
+msgid "Missing SKU"
+msgstr "رمز SKU مفقود"
+
+msgid "Missing featured image"
+msgstr "الصورة البارزة مفقودة"
+
+msgid "Missing full description"
+msgstr "الوصف الكامل مفقود"
+
+msgid "Missing or invalid shipping weight"
+msgstr "وزن الشحن مفقود أو غير صالح"
+
+msgid "Missing shipping class"
+msgstr "فئة الشحن مفقودة"
+
+msgid "Missing short description"
+msgstr "الوصف المختصر مفقود"
+
+msgid "Network: %s"
+msgstr "الشبكة: %s"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "No"
+msgstr "لا"
+
+msgid "No active scan was found or it cannot be canceled."
+msgstr "لم يتم العثور على فحص نشط أو لا يمكن إلغاؤه."
+
+msgid "No editable product fields were submitted."
+msgstr "لم يتم إرسال أي حقول قابلة للتحرير للمنتج."
+
+msgid "No issues detected"
+msgstr "لم يتم اكتشاف مشكلات"
+
+msgid "No issues found."
+msgstr "لم يتم العثور على مشكلات."
+
+msgid "No matching variation can be edited in this panel."
+msgstr "لا يمكن تحرير أي نوع مطابق من أنواع المنتج في هذه اللوحة."
+
+msgid "No product changes were submitted."
+msgstr "لم يتم إرسال أي تغييرات على المنتج."
+
+msgid "No product is available to display."
+msgstr "لا يوجد منتج متاح للعرض."
+
+msgid "No products match the filter."
+msgstr "لا توجد منتجات تطابق عامل التصفية."
+
+msgid "No report has been generated yet. Click \"Start new scan\" to begin."
+msgstr "لم يتم إنشاء أي تقرير بعد. انقر على \"بدء فحص جديد\" للبدء."
+
+msgid "No report yet"
+msgstr "لا يوجد تقرير بعد"
+
+msgid "No shipping class"
+msgstr "لا توجد فئة شحن"
+
+msgid "No valid price"
+msgstr "لا يوجد سعر صالح"
+
+msgid "No variation price changes were submitted."
+msgstr "لم يتم إرسال أي تغييرات على أسعار أنواع المنتج."
+
+msgid "No variation stock changes were submitted."
+msgstr "لم يتم إرسال أي تغييرات على مخزون أنواع المنتج."
+
+msgid "No variation weight changes were submitted."
+msgstr "لم يتم إرسال أي تغييرات على أوزان أنواع المنتج."
+
+msgid "Not scanned yet"
+msgstr "لم يتم الفحص بعد"
+
+msgid "One or more submitted fields cannot be edited here."
+msgstr "يتعذر تحرير حقل واحد أو أكثر من الحقول المرسلة هنا."
+
+msgid "One or more variations have no valid price"
+msgstr "يوجد نوع واحد أو أكثر من أنواع المنتج دون سعر صالح"
+
+msgid "Only when the store has shipping classes"
+msgstr "فقط عندما يحتوي المتجر على فئات شحن"
+
+msgid "Open WooCommerce settings"
+msgstr "فتح إعدادات WooCommerce"
+
+msgid "Out of stock"
+msgstr "نفد المخزون"
+
+msgid "Page {current} of {total}"
+msgstr "الصفحة {current} من {total}"
+
+msgid "Preparing product scan..."
+msgstr "جارٍ إعداد فحص المنتجات..."
+
+msgid "Preparing..."
+msgstr "جارٍ الإعداد..."
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Price"
+msgstr "السعر"
+
+msgid "Product"
+msgstr "المنتج"
+
+msgid "Product Scan Settings"
+msgstr "إعدادات فحص المنتجات"
+
+msgid "Product categories are invalid."
+msgstr "فئات المنتجات غير صالحة."
+
+msgid "Product categories could not be loaded."
+msgstr "تعذر تحميل فئات المنتجات."
+
+msgid "Product changes saved."
+msgstr "تم حفظ تغييرات المنتج."
+
+msgid "Product name"
+msgstr "اسم المنتج"
+
+msgid "Product report pages"
+msgstr "صفحات تقرير المنتجات"
+
+msgid "Product scan completed."
+msgstr "اكتمل فحص المنتجات."
+
+msgid "Product text is invalid."
+msgstr "نص المنتج غير صالح."
+
+msgid "Products in report"
+msgstr "المنتجات في التقرير"
+
+msgid "Products that need shipping are reported when they have no shipping class. Stores that have not created any shipping class are never affected."
+msgstr "يتم الإبلاغ عن المنتجات التي تتطلب الشحن عندما لا تكون لها فئة شحن. ولا تتأثر المتاجر التي لم تنشئ أي فئة شحن."
+
+msgid "QR code for %s"
+msgstr "رمز QR لـ %s"
+
+msgid "QR could not be generated; copy the address instead."
+msgstr "تعذر إنشاء رمز QR؛ يُرجى نسخ العنوان بدلًا من ذلك."
+
+msgid "Regular price"
+msgstr "السعر العادي"
+
+msgid "Report actions"
+msgstr "إجراءات التقرير"
+
+msgid "Report is ready"
+msgstr "التقرير جاهز"
+
+msgid "Report summary"
+msgstr "ملخص التقرير"
+
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+msgid "Rows per page"
+msgstr "الصفوف لكل صفحة"
+
+msgid "Run a scan to download the report."
+msgstr "أجرِ فحصًا لتنزيل التقرير."
+
+msgid "SKU"
+msgstr "رمز SKU"
+
+msgid "Sale price"
+msgstr "سعر التخفيض"
+
+msgid "Save changes"
+msgstr "حفظ التغييرات"
+
+msgid "Save settings"
+msgstr "حفظ الإعدادات"
+
+msgid "Saving..."
+msgstr "جارٍ الحفظ..."
+
+msgid "Scan completed"
+msgstr "اكتمل الفحص"
+
+msgid "Scan settings"
+msgstr "إعدادات الفحص"
+
+msgid "Scan status"
+msgstr "حالة الفحص"
+
+msgid "Scan your products to find missing data, pricing and content problems, and fix them right from this page."
+msgstr "افحص منتجاتك لاكتشاف البيانات المفقودة ومشكلات الأسعار والمحتوى، وأصلحها مباشرةً من هذه الصفحة."
+
+msgid "Scanning products"
+msgstr "جارٍ فحص المنتجات"
+
+msgid "Search product name..."
+msgstr "ابحث عن اسم المنتج..."
+
+msgid "Select a cryptocurrency to see its wallet and QR code."
+msgstr "اختر عملة رقمية لعرض عنوان محفظتها ورمز QR الخاص بها."
+
+msgid "Select a valid product image."
+msgstr "حدد صورة منتج صالحة."
+
+msgid "Select at least one product category."
+msgstr "حدد فئة منتج واحدة على الأقل."
+
+msgid "Selected network"
+msgstr "الشبكة المحددة"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "Settings saved successfully."
+msgstr "تم حفظ الإعدادات بنجاح."
+
+msgid "Shipping class"
+msgstr "فئة الشحن"
+
+msgid "Shipping class check"
+msgstr "فحص فئة الشحن"
+
+msgid "Shipping classes could not be loaded."
+msgstr "تعذر تحميل فئات الشحن."
+
+msgid "Shipping weight"
+msgstr "وزن الشحن"
+
+msgid "Shop Inspector"
+msgstr "مفتش المتجر"
+
+msgid "Shop Inspector Product Health"
+msgstr "صحة منتجات Shop Inspector"
+
+msgid "Shop Inspector is built with care to make WooCommerce stores healthier. If it has saved you time or helped you improve your store, you can donate to its continued development."
+msgstr "تم تطوير Shop Inspector بعناية للمساعدة في تحسين صحة متاجر WooCommerce. إذا وفّرت عليك وقتًا أو ساعدتك في تحسين متجرك، يمكنك التبرع لدعم استمرار تطويرها."
+
+msgid "Shop Inspector sections"
+msgstr "أقسام Shop Inspector"
+
+msgid "Short description"
+msgstr "وصف مختصر"
+
+msgid "Show fields to fix"
+msgstr "إظهار الحقول المطلوب إصلاحها"
+
+msgid "Show issues"
+msgstr "عرض المشكلات"
+
+msgid "Solar Hijri (Jalali)"
+msgstr "هجري شمسي (جلالي)"
+
+msgid "Start new scan"
+msgstr "بدء فحص جديد"
+
+msgid "Stock"
+msgstr "المخزون"
+
+msgid "Stock quantity"
+msgstr "كمية المخزون"
+
+msgid "Stock status"
+msgstr "حالة المخزون"
+
+msgid "Support"
+msgstr "الدعم"
+
+msgid "The first option checks every variation. The second option checks only published, purchasable variations."
+msgstr "يفحص الخيار الأول جميع أنواع المنتج. أما الخيار الثاني فيفحص الأنواع المنشورة والمتاحة للشراء فقط."
+
+msgid "The media library is unavailable. Reload the page and try again."
+msgstr "مكتبة الوسائط غير متاحة. أعد تحميل الصفحة وحاول مرة أخرى."
+
+msgid "The product ID is invalid."
+msgstr "معرّف المنتج غير صالح."
+
+msgid "The product changes are invalid."
+msgstr "تغييرات المنتج غير صالحة."
+
+msgid "The product was saved, but its report could not be refreshed. Run the scan again."
+msgstr "تم حفظ المنتج، ولكن تعذر تحديث تقريره. أجرِ الفحص مرة أخرى."
+
+msgid "The product was saved, but its report could not be saved. Run the scan again."
+msgstr "تم حفظ المنتج، ولكن تعذر حفظ تقريره. أجرِ الفحص مرة أخرى."
+
+msgid "The scan engine is unavailable."
+msgstr "محرك الفحص غير متاح."
+
+msgid "The scan page number is invalid."
+msgstr "رقم صفحة الفحص غير صالح."
+
+msgid "The scan was canceled."
+msgstr "تم إلغاء الفحص."
+
+msgid "This is a store-wide WooCommerce setting, not a product field."
+msgstr "هذا إعداد عام لمتجر WooCommerce، وليس حقلًا خاصًا بالمنتج."
+
+msgid "To use Shop Inspector, install and activate WooCommerce first."
+msgstr "لاستخدام Shop Inspector، ثبّت WooCommerce وفعّله أولًا."
+
+msgid "Uncategorized"
+msgstr "غير مصنف"
+
+msgid "Use this image"
+msgstr "استخدم هذه الصورة"
+
+msgid "Variation price check"
+msgstr "فحص أسعار أنواع المنتج"
+
+msgid "Variation prices"
+msgstr "أسعار أنواع المنتج"
+
+msgid "Variation prices are invalid."
+msgstr "أسعار أنواع المنتج غير صالحة."
+
+msgid "Variation stock values are invalid."
+msgstr "قيم مخزون أنواع المنتج غير صالحة."
+
+msgid "Variation weights"
+msgstr "أوزان أنواع المنتج"
+
+msgid "Variation weights are invalid."
+msgstr "أوزان أنواع المنتج غير صالحة."
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "Wallet address"
+msgstr "عنوان المحفظة"
+
+msgid "Warnings"
+msgstr "تحذيرات"
+
+msgid "Weight unit"
+msgstr "وحدة الوزن"
+
+msgid "WooCommerce is not active."
+msgstr "WooCommerce غير مفعّل."
+
+msgid "WooCommerce product quality inspector"
+msgstr "أداة فحص جودة منتجات WooCommerce"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "You cannot edit this product."
+msgstr "لا يمكنك تحرير هذا المنتج."
+
+msgid "You do not have permission to edit products."
+msgstr "ليس لديك إذن بتحرير المنتجات."
+
+msgid "You do not have permission."
+msgstr "ليس لديك الإذن المطلوب."
+
+msgid "products scanned"
+msgstr "منتج تم فحصها"
+
+msgid "{count} products"
+msgstr "{count} منتج"
+
+msgid "← Back to dashboard"
+msgstr "→ العودة إلى لوحة التحكم"
+
+
+msgid "Islamic Hijri (Lunar)"
+msgstr "هجري قمري إسلامي"

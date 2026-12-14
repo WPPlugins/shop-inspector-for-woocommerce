@@ -5,6 +5,13 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class Shop_Inspector_Scanner {
 
+    /**
+     * Whether the store has at least one shipping class (lazy, per instance).
+     *
+     * @var bool|null
+     */
+    private $has_shipping_classes = null;
+
     const BATCH_SIZE = 30;
     const SCAN_LOCK_TTL = 900;
     const SCAN_PAGE_OPTION = 'shop_inspector_scan_page_state';
@@ -707,6 +714,33 @@ class Shop_Inspector_Scanner {
     }
 
     /**
+     * Whether products should be checked for a missing shipping class.
+     *
+     * The check only runs when the store defines at least one shipping class,
+     * so stores that do not use shipping classes are never affected.
+     */
+    private function should_check_shipping_class() {
+        if ( 'off' === get_option( 'shop_inspector_shipping_class_check', 'auto' ) ) {
+            return false;
+        }
+
+        if ( null === $this->has_shipping_classes ) {
+            $class_ids = get_terms(
+                array(
+                    'taxonomy'   => 'product_shipping_class',
+                    'hide_empty' => false,
+                    'fields'     => 'ids',
+                    'number'     => 1,
+                )
+            );
+
+            $this->has_shipping_classes = ! is_wp_error( $class_ids ) && ! empty( $class_ids );
+        }
+
+        return $this->has_shipping_classes;
+    }
+
+    /**
      * بررسی سلامت یک محصول.
      */
     private function inspect_product( $product ) {
@@ -834,6 +868,20 @@ class Shop_Inspector_Scanner {
             );
 
             $score -= 10;
+        }
+
+        if (
+            $this->should_check_shipping_class() &&
+            $product->needs_shipping() &&
+            ! $product->get_shipping_class_id()
+        ) {
+            $issues[] = array(
+                'code'   => 'shipping_class',
+                'label'  => __( 'Missing shipping class', 'shop-inspector-for-woocommerce' ),
+                'weight' => 5,
+            );
+
+            $score -= 5;
         }
 
         if ( ! $product->is_in_stock() ) {

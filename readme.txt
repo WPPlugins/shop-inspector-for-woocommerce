@@ -6,7 +6,7 @@ Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 7.0
 Tested up to: 7.1
-Stable tag: 1.5.09.38
+Stable tag: 1.5.09.62
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -19,9 +19,11 @@ Shop Inspector reviews published WooCommerce products for missing featured image
 Features include:
 * Review WooCommerce product data quality.
 * Identify product pricing issues, including prices for variable product variations.
+* Optionally report shippable products that have no WooCommerce shipping class, and assign one from the report. The check runs only when the store has created at least one shipping class and can be disabled in the settings.
 * Choose to scan all variations or only published, in-stock variations.
 * Filter and paginate findings by issue type.
 * View reports and export them as CSV.
+* Choose Gregorian, Solar Hijri (Jalali), or Islamic Hijri (Lunar) dates for scan reports and CSV filenames.
 * Translation-ready interface; translations are managed on translate.wordpress.org.
 * Display product health with an Elementor widget in page and archive templates.
 
@@ -56,6 +58,20 @@ Shop Inspector does not require an account, license, or external service for pro
 Donation details are optional and are only displayed when provided by the plugin maintainer in the donation module.
 
 == Changelog ==
+
+= 1.5.09.54 =
+* Add Islamic Hijri (Lunar) date formatting, with Umm al-Qura support when PHP Intl is available.
+* Preserve the selected Gregorian, Solar Hijri, or Islamic Hijri calendar in scan dates and CSV filenames.
+* Add Persian, Arabic, Spanish, and Simplified Chinese localization updates.
+
+= 1.5.09.41 =
+* Improve the WordPress.org compliance structure and remove bundled translation loading.
+* Add an extensible Elementor product health widget and update release packaging.
+* Standardize plugin prefixes and preserve the stable WordPress.org plugin slug.
+
+= 1.5.09.30 =
+* Add an optional shipping class check and a shipping class selector in the inline product editor.
+* Make remaining error messages translatable.
 
 = 1.5.09.29 =
 * Use standard WordPress translation functions and the plugin slug as text domain.

@@ -75,6 +75,85 @@
         });
     });
 
+    // First-visit product tour; completion is stored per WordPress user in this browser.
+    if (typeof ShopInspectorAdmin !== 'undefined') {
+        const tourOverlay = document.getElementById('si-tour-overlay');
+        const tourLauncher = document.getElementById('si-tour-launcher');
+        if (tourOverlay && tourLauncher) {
+            const t = ShopInspectorAdmin.strings || {};
+            const tourSteps = [
+                { target: '.si-tabs', title: t.tourDashboardTitle, text: t.tourDashboardText },
+                { target: '.si-hero', title: t.tourScanTitle, text: t.tourScanText },
+                { target: '.si-stats', title: t.tourStatsTitle, text: t.tourStatsText },
+                { target: '.si-panel', title: t.tourResultsTitle, text: t.tourResultsText },
+                { target: '.si-side', title: t.tourReportsTitle, text: t.tourReportsText }
+            ].filter(step => document.querySelector(step.target));
+            let tourIndex = 0;
+            const tourCard = tourOverlay.querySelector('.si-tour-card');
+            const tourTitle = document.getElementById('si-tour-title');
+            const tourDescription = document.getElementById('si-tour-description');
+            const tourCount = document.getElementById('si-tour-count');
+            const tourProgress = document.getElementById('si-tour-progress');
+            const prevButton = document.getElementById('si-tour-prev');
+            const nextButton = document.getElementById('si-tour-next');
+            const skipButton = document.getElementById('si-tour-skip');
+            let highlighted = null;
+            const storageKey = 'shopInspectorTourCompleted_' + String(ShopInspectorAdmin.userId || 'user');
+            const clearHighlight = () => {
+                if (highlighted) highlighted.classList.remove('si-tour-highlight');
+                highlighted = null;
+            };
+            const closeTour = completed => {
+                clearHighlight();
+                tourOverlay.hidden = true;
+                document.body.classList.remove('si-tour-open');
+                if (completed) {
+                    try { window.localStorage.setItem(storageKey, '1'); } catch (error) { /* Storage may be disabled. */ }
+                }
+            };
+            const showTourStep = () => {
+                clearHighlight();
+                const step = tourSteps[tourIndex];
+                if (!step) return closeTour(true);
+                highlighted = document.querySelector(step.target);
+                if (highlighted) {
+                    highlighted.classList.add('si-tour-highlight');
+                    highlighted.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                }
+                tourTitle.textContent = step.title || t.tourTitle || 'Shop Inspector';
+                tourDescription.textContent = step.text || '';
+                tourCount.textContent = (t.tourStep || 'Step {current} of {total}')
+                    .replace('{current}', String(tourIndex + 1)).replace('{total}', String(tourSteps.length));
+                tourProgress.style.width = ((tourIndex + 1) / tourSteps.length * 100) + '%';
+                prevButton.textContent = t.tourPrevious || 'Previous';
+                prevButton.disabled = tourIndex === 0;
+                nextButton.textContent = tourIndex === tourSteps.length - 1 ? (t.tourFinish || 'Finish') : (t.tourNext || 'Next');
+                skipButton.textContent = t.tourSkip || 'Skip tour';
+            };
+            const openTour = () => {
+                if (!tourSteps.length) return;
+                tourIndex = 0;
+                tourOverlay.hidden = false;
+                document.body.classList.add('si-tour-open');
+                showTourStep();
+                nextButton.focus();
+            };
+            tourLauncher.addEventListener('click', openTour);
+            prevButton.addEventListener('click', () => { if (tourIndex > 0) { tourIndex--; showTourStep(); } });
+            nextButton.addEventListener('click', () => {
+                if (tourIndex < tourSteps.length - 1) { tourIndex++; showTourStep(); }
+                else closeTour(true);
+            });
+            skipButton.addEventListener('click', () => closeTour(true));
+            document.getElementById('si-tour-close').addEventListener('click', () => closeTour(true));
+            tourOverlay.addEventListener('click', event => { if (event.target === tourOverlay) closeTour(true); });
+            document.addEventListener('keydown', event => { if (event.key === 'Escape' && !tourOverlay.hidden) closeTour(true); });
+            let hasSeenTour = false;
+            try { hasSeenTour = window.localStorage.getItem(storageKey) === '1'; } catch (error) { /* Start tour when storage is unavailable. */ }
+            if (!hasSeenTour && document.querySelector('.si-hero')) window.setTimeout(openTour, 450);
+        }
+    }
+
     const start = document.getElementById('si-start-scan');
     const body = document.getElementById('si-results-body');
     if (!start || !body || typeof ShopInspectorAdmin === 'undefined') return;
@@ -305,6 +384,12 @@
             const selected = new Set(selectedIds);
             const options = fields.category.terms.map(term => `<option value="${esc(term.id)}"${selected.has(String(term.id)) ? ' selected' : ''}>${esc(term.name)}</option>`).join('');
             sections.push(`<div class="si-inline-field">${label(fields.category.label)}<select data-field="category_ids" data-original-value="${esc(JSON.stringify(selectedIds))}" multiple size="5">${options}</select></div>`);
+        }
+        if (fields.shipping_class) {
+            canSave = true;
+            const selectedClassId = String(fields.shipping_class.selected_id || '');
+            const classOptions = fields.shipping_class.terms.map(term => `<option value="${esc(term.id)}"${selectedClassId === String(term.id) ? ' selected' : ''}>${esc(term.name)}</option>`).join('');
+            sections.push(`<div class="si-inline-field">${label(fields.shipping_class.label)}<select data-field="shipping_class_id" data-original-value="${esc(selectedClassId)}"><option value="">${esc(fields.shipping_class.none_label)}</option>${classOptions}</select></div>`);
         }
         if (fields.stock) {
             canSave = true;

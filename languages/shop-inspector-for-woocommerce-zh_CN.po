@@ -1,0 +1,649 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.54\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: shop-inspector-for-woocommerce\n"
+
+msgid "A friendly Shop Inspector mascot holding a heart and magnifying glass"
+msgstr "手持爱心和放大镜的友好商店检查员吉祥物"
+
+msgid "A little donation goes a long way"
+msgstr "小额捐赠也能发挥很大作用"
+
+msgid "A selected product category does not exist."
+msgstr "所选产品分类不存在。"
+
+msgid "A selected shipping class does not exist."
+msgstr "所选配送类别不存在。"
+
+msgid "A variation cannot be edited."
+msgstr "无法编辑此产品变体。"
+
+msgid "A variation price cannot be edited."
+msgstr "无法编辑产品变体价格。"
+
+msgid "A variation stock value cannot be edited."
+msgstr "无法编辑产品变体库存值。"
+
+msgid "Access denied"
+msgstr "访问被拒绝"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Address copied."
+msgstr "地址已复制。"
+
+msgid "All issue types"
+msgstr "所有问题类型"
+
+msgid "An error occurred while scanning."
+msgstr "扫描过程中发生错误。"
+
+msgid "An internal error occurred while canceling the scan."
+msgstr "取消扫描时发生内部错误。"
+
+msgid "An internal error occurred while scanning products."
+msgstr "扫描产品时发生内部错误。"
+
+msgid "An internal error occurred while starting the scan."
+msgstr "启动扫描时发生内部错误。"
+
+msgid "Available on backorder"
+msgstr "可延期交货"
+
+msgid "Average health score"
+msgstr "平均健康评分"
+
+msgid "Categories"
+msgstr "分类"
+
+msgid "Check all variations"
+msgstr "检查所有变体"
+
+msgid "Check purchasable variations only"
+msgstr "仅检查可购买的变体"
+
+msgid "Check your store quality!"
+msgstr "检查您的商店质量！"
+
+msgid "Choose a product image"
+msgstr "选择产品图片"
+
+msgid "Choose a valid shipping class."
+msgstr "请选择有效的配送类别。"
+
+msgid "Choose a valid stock status for every variation."
+msgstr "请为每个产品变体选择有效的库存状态。"
+
+msgid "Choose a valid stock status."
+msgstr "请选择有效的库存状态。"
+
+msgid "Choose how products are checked."
+msgstr "选择产品检查方式。"
+
+msgid "Choose how to donate"
+msgstr "选择捐赠方式"
+
+msgid "Choose image"
+msgstr "选择图片"
+
+msgid "Choose the calendar used for the latest scan date and CSV filenames. Site-local time is preserved."
+msgstr "选择用于最近扫描日期和 CSV 文件名的日历。保留网站本地时间。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Welcome to Shop Inspector"
+msgstr "欢迎使用 Shop Inspector"
+
+msgid "Take a quick tour to learn the main areas of the module."
+msgstr "快速浏览以了解该模块的主要区域。"
+
+msgid "Finish"
+msgstr "完成"
+
+msgid "Skip tour"
+msgstr "跳过导览"
+
+msgid "Module guide"
+msgstr "模块指南"
+
+msgid "Step {current} of {total}"
+msgstr "第 {current} 步，共 {total} 步"
+
+msgid "Dashboard overview"
+msgstr "仪表盘概览"
+
+msgid "Use these tabs to switch between the dashboard and scan settings."
+msgstr "使用这些标签页在仪表盘和扫描设置之间切换。"
+
+msgid "Start a product scan"
+msgstr "开始产品扫描"
+
+msgid "Start a scan to inspect your WooCommerce products and build a quality report."
+msgstr "开始扫描以检查您的 WooCommerce 产品并生成质量报告。"
+
+msgid "Store health summary"
+msgstr "商店健康摘要"
+
+msgid "Review the average health score and the number of critical issues, warnings, and healthy products."
+msgstr "查看平均健康评分，以及严重问题、警告和健康产品的数量。"
+
+msgid "Issue details and filters"
+msgstr "问题详情和筛选器"
+
+msgid "Search products, filter detected issues, review health scores, and open products to fix them."
+msgstr "搜索产品、筛选检测到的问题、查看健康评分，并打开产品进行修复。"
+
+msgid "Reports and scan status"
+msgstr "报告和扫描状态"
+
+msgid "Download the report and check when the latest scan was performed."
+msgstr "下载报告并查看最近一次扫描的时间。"
+
+msgid "Continue to secure payment"
+msgstr "继续安全付款"
+
+msgid "Copy wallet address"
+msgstr "复制钱包地址"
+
+msgid "Could not copy. Please copy manually."
+msgstr "无法复制，请手动复制。"
+
+msgid "Could not load product fields."
+msgstr "无法加载产品字段。"
+
+msgid "Critical issues"
+msgstr "严重问题"
+
+msgid "Cryptocurrency"
+msgstr "加密货币"
+
+msgid "Custom product ID"
+msgstr "自定义产品 ID"
+
+msgid "Dashboard"
+msgstr "仪表盘"
+
+msgid "Date calendar"
+msgstr "日期日历"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "Developed by"
+msgstr "开发者"
+
+msgid "Disabled"
+msgstr "已禁用"
+
+msgid "Display settings"
+msgstr "显示设置"
+
+msgid "Donate to the project"
+msgstr "向项目捐赠"
+
+msgid "Donation is entirely optional and does not unlock paid features or change plugin functionality."
+msgstr "捐赠完全出于自愿，不会解锁付费功能，也不会改变插件的功能。"
+
+msgid "Donation methods are not configured yet."
+msgstr "尚未配置捐赠方式。"
+
+msgid "Download CSV report"
+msgstr "下载 CSV 报告"
+
+msgid "Edit link"
+msgstr "编辑链接"
+
+msgid "Edit product"
+msgstr "编辑产品"
+
+msgid "Edit unavailable"
+msgstr "无法编辑"
+
+msgid "Enter a product SKU."
+msgstr "请输入产品 SKU。"
+
+msgid "Enter a valid non-negative product price."
+msgstr "请输入有效的非负产品价格。"
+
+msgid "Enter a valid non-negative stock quantity for every variation."
+msgstr "请为每个产品变体输入有效的非负库存数量。"
+
+msgid "Enter a valid non-negative stock quantity."
+msgstr "请输入有效的非负库存数量。"
+
+msgid "Enter a valid variation price."
+msgstr "请输入有效的产品变体价格。"
+
+msgid "Enter a valid weight for every listed variation."
+msgstr "请为列表中的每个产品变体输入有效重量。"
+
+msgid "Enter a valid weight greater than zero."
+msgstr "请输入大于零的有效重量。"
+
+msgid "Every contribution, no matter the size, means a lot. Thank you for being part of this journey."
+msgstr "无论金额大小，每一份支持都意义非凡。感谢您参与这段旅程。"
+
+msgid "Featured image"
+msgstr "特色图片"
+
+msgid "Filter by detected issue"
+msgstr "按检测到的问题筛选"
+
+msgid "Gregorian"
+msgstr "公历"
+
+msgid "Health score"
+msgstr "健康评分"
+
+msgid "Healthy products"
+msgstr "健康产品"
+
+msgid "Help Shop Inspector grow"
+msgstr "助力 Shop Inspector 持续发展"
+
+msgid "Hide edit fields"
+msgstr "隐藏编辑字段"
+
+msgid "Important: send only the selected cryptocurrency using the exact network shown above. Transfers on the wrong network may be lost."
+msgstr "重要提示：请仅通过上方显示的准确网络发送所选加密货币。通过错误网络转账可能导致资金丢失。"
+
+msgid "In stock"
+msgstr "有库存"
+
+msgid "Invalid WooCommerce weight unit"
+msgstr "WooCommerce 重量单位无效"
+
+msgid "Issue details"
+msgstr "问题详情"
+
+msgid "Issues"
+msgstr "问题"
+
+msgid "Issues found"
+msgstr "发现的问题"
+
+msgid "Last scan"
+msgstr "上次扫描"
+
+msgid "Leave empty in product templates to use the current product."
+msgstr "在产品模板中留空即可使用当前产品。"
+
+msgid "Loading detected fields..."
+msgstr "正在加载检测到的字段..."
+
+msgid "Loading product editor..."
+msgstr "正在加载产品编辑器..."
+
+msgid "Missing SKU"
+msgstr "缺少 SKU"
+
+msgid "Missing featured image"
+msgstr "缺少特色图片"
+
+msgid "Missing full description"
+msgstr "缺少完整描述"
+
+msgid "Missing or invalid shipping weight"
+msgstr "缺少或无效的配送重量"
+
+msgid "Missing shipping class"
+msgstr "缺少配送类别"
+
+msgid "Missing short description"
+msgstr "缺少简短描述"
+
+msgid "Network: %s"
+msgstr "网络：%s"
+
+msgid "Next"
+msgstr "下一页"
+
+msgid "No"
+msgstr "否"
+
+msgid "No active scan was found or it cannot be canceled."
+msgstr "未找到正在进行的扫描，或无法取消该扫描。"
+
+msgid "No editable product fields were submitted."
+msgstr "未提交可编辑的产品字段。"
+
+msgid "No issues detected"
+msgstr "未发现问题"
+
+msgid "No issues found."
+msgstr "未发现问题。"
+
+msgid "No matching variation can be edited in this panel."
+msgstr "此面板中没有可编辑的匹配产品变体。"
+
+msgid "No product changes were submitted."
+msgstr "未提交任何产品更改。"
+
+msgid "No product is available to display."
+msgstr "没有可显示的产品。"
+
+msgid "No products match the filter."
+msgstr "没有符合筛选条件的产品。"
+
+msgid "No report has been generated yet. Click \"Start new scan\" to begin."
+msgstr "尚未生成报告。点击“开始新扫描”以启动扫描。"
+
+msgid "No report yet"
+msgstr "尚无报告"
+
+msgid "No shipping class"
+msgstr "无配送类别"
+
+msgid "No valid price"
+msgstr "没有有效价格"
+
+msgid "No variation price changes were submitted."
+msgstr "未提交任何产品变体价格更改。"
+
+msgid "No variation stock changes were submitted."
+msgstr "未提交任何产品变体库存更改。"
+
+msgid "No variation weight changes were submitted."
+msgstr "未提交任何产品变体重量更改。"
+
+msgid "Not scanned yet"
+msgstr "尚未扫描"
+
+msgid "One or more submitted fields cannot be edited here."
+msgstr "提交的一个或多个字段无法在此处编辑。"
+
+msgid "One or more variations have no valid price"
+msgstr "一个或多个产品变体没有有效价格"
+
+msgid "Only when the store has shipping classes"
+msgstr "仅当商店已设置配送类别时"
+
+msgid "Open WooCommerce settings"
+msgstr "打开 WooCommerce 设置"
+
+msgid "Out of stock"
+msgstr "缺货"
+
+msgid "Page {current} of {total}"
+msgstr "第 {current} 页，共 {total} 页"
+
+msgid "Preparing product scan..."
+msgstr "正在准备产品扫描..."
+
+msgid "Preparing..."
+msgstr "正在准备..."
+
+msgid "Previous"
+msgstr "上一页"
+
+msgid "Price"
+msgstr "价格"
+
+msgid "Product"
+msgstr "产品"
+
+msgid "Product Scan Settings"
+msgstr "产品扫描设置"
+
+msgid "Product categories are invalid."
+msgstr "产品分类无效。"
+
+msgid "Product categories could not be loaded."
+msgstr "无法加载产品分类。"
+
+msgid "Product changes saved."
+msgstr "产品更改已保存。"
+
+msgid "Product name"
+msgstr "产品名称"
+
+msgid "Product report pages"
+msgstr "产品报告页面"
+
+msgid "Product scan completed."
+msgstr "产品扫描已完成。"
+
+msgid "Product text is invalid."
+msgstr "产品文本无效。"
+
+msgid "Products in report"
+msgstr "报告中的产品"
+
+msgid "Products that need shipping are reported when they have no shipping class. Stores that have not created any shipping class are never affected."
+msgstr "需要配送的产品如果未设置配送类别，就会被列入报告。尚未创建任何配送类别的商店不会受到影响。"
+
+msgid "QR code for %s"
+msgstr "%s 的二维码"
+
+msgid "QR could not be generated; copy the address instead."
+msgstr "无法生成二维码；请改为复制地址。"
+
+msgid "Regular price"
+msgstr "原价"
+
+msgid "Report actions"
+msgstr "报告操作"
+
+msgid "Report is ready"
+msgstr "报告已准备就绪"
+
+msgid "Report summary"
+msgstr "报告摘要"
+
+msgid "Retry"
+msgstr "重试"
+
+msgid "Rows per page"
+msgstr "每页行数"
+
+msgid "Run a scan to download the report."
+msgstr "运行扫描以下载报告。"
+
+msgid "SKU"
+msgstr "SKU"
+
+msgid "Sale price"
+msgstr "促销价"
+
+msgid "Save changes"
+msgstr "保存更改"
+
+msgid "Save settings"
+msgstr "保存设置"
+
+msgid "Saving..."
+msgstr "正在保存..."
+
+msgid "Scan completed"
+msgstr "扫描完成"
+
+msgid "Scan settings"
+msgstr "扫描设置"
+
+msgid "Scan status"
+msgstr "扫描状态"
+
+msgid "Scan your products to find missing data, pricing and content problems, and fix them right from this page."
+msgstr "扫描您的产品，查找缺失数据、价格和内容问题，并直接在此页面进行修复。"
+
+msgid "Scanning products"
+msgstr "正在扫描产品"
+
+msgid "Search product name..."
+msgstr "搜索产品名称..."
+
+msgid "Select a cryptocurrency to see its wallet and QR code."
+msgstr "选择一种加密货币以查看其钱包地址和二维码。"
+
+msgid "Select a valid product image."
+msgstr "请选择有效的产品图片。"
+
+msgid "Select at least one product category."
+msgstr "请至少选择一个产品分类。"
+
+msgid "Selected network"
+msgstr "所选网络"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Settings saved successfully."
+msgstr "设置已成功保存。"
+
+msgid "Shipping class"
+msgstr "配送类别"
+
+msgid "Shipping class check"
+msgstr "配送类别检查"
+
+msgid "Shipping classes could not be loaded."
+msgstr "无法加载配送类别。"
+
+msgid "Shipping weight"
+msgstr "配送重量"
+
+msgid "Shop Inspector"
+msgstr "商店检查器"
+
+msgid "Shop Inspector Product Health"
+msgstr "Shop Inspector 产品健康状况"
+
+msgid "Shop Inspector is built with care to make WooCommerce stores healthier. If it has saved you time or helped you improve your store, you can donate to its continued development."
+msgstr "Shop Inspector 倾力打造，旨在帮助 WooCommerce 商店保持良好状态。如果它为您节省了时间或帮助您改善了商店，欢迎捐赠以支持项目持续开发。"
+
+msgid "Shop Inspector sections"
+msgstr "Shop Inspector 区块"
+
+msgid "Short description"
+msgstr "简短描述"
+
+msgid "Show fields to fix"
+msgstr "显示需要修复的字段"
+
+msgid "Show issues"
+msgstr "显示问题"
+
+msgid "Solar Hijri (Jalali)"
+msgstr "波斯太阳历（Jalali）"
+
+msgid "Start new scan"
+msgstr "开始新的扫描"
+
+msgid "Stock"
+msgstr "库存"
+
+msgid "Stock quantity"
+msgstr "库存数量"
+
+msgid "Stock status"
+msgstr "库存状态"
+
+msgid "Support"
+msgstr "支持"
+
+msgid "The first option checks every variation. The second option checks only published, purchasable variations."
+msgstr "第一个选项会检查所有产品变体。第二个选项仅检查已发布且可购买的产品变体。"
+
+msgid "The media library is unavailable. Reload the page and try again."
+msgstr "媒体库当前不可用。请重新加载页面后重试。"
+
+msgid "The product ID is invalid."
+msgstr "产品 ID 无效。"
+
+msgid "The product changes are invalid."
+msgstr "产品更改无效。"
+
+msgid "The product was saved, but its report could not be refreshed. Run the scan again."
+msgstr "产品已保存，但无法刷新其报告。请重新运行扫描。"
+
+msgid "The product was saved, but its report could not be saved. Run the scan again."
+msgstr "产品已保存，但无法保存其报告。请重新运行扫描。"
+
+msgid "The scan engine is unavailable."
+msgstr "扫描引擎不可用。"
+
+msgid "The scan page number is invalid."
+msgstr "扫描页码无效。"
+
+msgid "The scan was canceled."
+msgstr "扫描已取消。"
+
+msgid "This is a store-wide WooCommerce setting, not a product field."
+msgstr "这是适用于整个商店的 WooCommerce 设置，而不是产品字段。"
+
+msgid "To use Shop Inspector, install and activate WooCommerce first."
+msgstr "要使用 Shop Inspector，请先安装并启用 WooCommerce。"
+
+msgid "Uncategorized"
+msgstr "未分类"
+
+msgid "Use this image"
+msgstr "使用此图片"
+
+msgid "Variation price check"
+msgstr "产品变体价格检查"
+
+msgid "Variation prices"
+msgstr "产品变体价格"
+
+msgid "Variation prices are invalid."
+msgstr "产品变体价格无效。"
+
+msgid "Variation stock values are invalid."
+msgstr "产品变体库存值无效。"
+
+msgid "Variation weights"
+msgstr "产品变体重量"
+
+msgid "Variation weights are invalid."
+msgstr "产品变体重量无效。"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Wallet address"
+msgstr "钱包地址"
+
+msgid "Warnings"
+msgstr "警告"
+
+msgid "Weight unit"
+msgstr "重量单位"
+
+msgid "WooCommerce is not active."
+msgstr "WooCommerce 未启用。"
+
+msgid "WooCommerce product quality inspector"
+msgstr "WooCommerce 产品质量检查工具"
+
+msgid "Yes"
+msgstr "是"
+
+msgid "You cannot edit this product."
+msgstr "您无法编辑此产品。"
+
+msgid "You do not have permission to edit products."
+msgstr "您没有编辑产品的权限。"
+
+msgid "You do not have permission."
+msgstr "您没有相应权限。"
+
+msgid "products scanned"
+msgstr "已扫描的产品"
+
+msgid "{count} products"
+msgstr "{count} 个产品"
+
+msgid "← Back to dashboard"
+msgstr "← 返回仪表盘"
+
+
+msgid "Islamic Hijri (Lunar)"
+msgstr "伊斯兰回历（阴历）"

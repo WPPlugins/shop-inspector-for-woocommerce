@@ -2143,3 +2143,25 @@ tr[data-status="warning"] .si-pill {
         gap: 6px;
     }
 }
+
+
+/* Guided onboarding tour */
+.si-tour-launcher{display:inline-flex;align-items:center;gap:7px;margin:0;padding:8px 12px;border:1px solid #b9dfe5;border-radius:9px;background:#f0fbfc;color:#087f8c;font:inherit;font-weight:600;line-height:1.4;white-space:nowrap;cursor:pointer}
+.si-tour-launcher:hover{background:#e2f6f8;border-color:#72cbd5}
+.si-topbar .si-tabs .si-tour-launcher{flex:0 0 auto}
+.si-topbar .si-tabs .si-tour-launcher:focus-visible{outline:2px solid #087f8c;outline-offset:2px}
+.si-tour-launcher svg{width:17px;height:17px}
+.si-tour-overlay[hidden]{display:none!important}
+.si-tour-overlay{position:fixed;inset:0;z-index:100100;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(13,25,43,.58);backdrop-filter:blur(2px)}
+.si-tour-card{position:relative;width:min(440px,100%);padding:30px 28px 22px;border:1px solid #c7edf0;border-radius:17px;background:#fff;box-shadow:0 18px 65px rgba(0,0,0,.24);color:#17243b;text-align:start;direction:inherit}
+.si-tour-close{position:absolute;inset-block-start:10px;inset-inline-end:13px;border:0;background:transparent;color:#738096;font-size:25px;line-height:1;cursor:pointer}
+.si-tour-count{display:block;margin-bottom:12px;color:#078b98;font-size:12px;font-weight:700}
+.si-tour-card h2{margin:0 0 10px;color:#17243b;font-size:21px;line-height:1.5}
+.si-tour-card p{margin:0 0 20px;color:#536176;font-size:14px;line-height:1.9}
+.si-tour-progress{height:6px;margin-bottom:20px;overflow:hidden;border-radius:8px;background:#e8edf2}
+.si-tour-progress span{display:block;width:0;height:100%;border-radius:8px;background:#12a5b3;transition:width .2s ease}
+.si-tour-actions{display:flex;justify-content:space-between;gap:10px}
+.si-tour-actions .button{min-width:100px;min-height:38px}
+.si-tour-skip{display:block;margin:14px auto 0;padding:4px 8px;border:0;background:transparent;color:#078b98;cursor:pointer}
+.si-tour-highlight{position:relative!important;z-index:100101!important;outline:3px solid #19b8c5!important;outline-offset:5px!important;border-radius:10px!important;box-shadow:0 0 0 7px rgba(25,184,197,.17)!important}
+@media(max-width:600px){.si-tour-card{padding:27px 20px 18px}.si-topbar .si-tabs .si-tour-launcher{padding:7px 8px;font-size:12px}}

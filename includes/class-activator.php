@@ -19,9 +19,6 @@ class Shop_Inspector_Activator {
             add_option( SHOP_INSPECTOR_OPTION_STAGING, array(), '', false );
         }
 
-        if ( false === get_option( 'shop_inspector_date_calendar', false ) ) {
-            add_option( 'shop_inspector_date_calendar', 'gregorian', '', false );
-        }
     }
 
     public static function deactivate() {

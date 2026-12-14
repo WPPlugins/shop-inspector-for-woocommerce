@@ -1,7 +1,10 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.29\n"
+"Project-Id-Version: Shop Inspector for WooCommerce 1.5.09.39\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shop-inspector-for-woocommerce\n"
+"PO-Revision-Date: 2026-12-08 02:14+0330\n"
+"Last-Translator: Mahdi Shobeiri\n"
+"Language-Team: Persian\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -18,6 +21,9 @@ msgstr "یک حمایت کوچک، همراهی بزرگی است"
 msgid "A selected product category does not exist."
 msgstr "یکی از دسته‌بندی‌های انتخاب‌شده وجود ندارد."
 
+msgid "A selected shipping class does not exist."
+msgstr "کلاس حمل‌ونقل انتخاب‌شده وجود ندارد."
+
 msgid "A variation cannot be edited."
 msgstr "یکی از تنوع‌ها قابل ویرایش نیست."
 
@@ -26,6 +32,9 @@ msgstr "قیمت یکی از تنوع‌ها قابل ویرایش نیست."
 
 msgid "A variation stock value cannot be edited."
 msgstr "موجودی یکی از تنوع‌ها قابل ویرایش نیست."
+
+msgid "Access denied"
+msgstr "دسترسی مجاز نیست."
 
 msgid "Action"
 msgstr "عملیات"
@@ -38,6 +47,15 @@ msgstr "همه مشکلات"
 
 msgid "An error occurred while scanning."
 msgstr "در اجرای بررسی خطایی رخ داد."
+
+msgid "An internal error occurred while canceling the scan."
+msgstr "هنگام لغو بررسی خطای داخلی رخ داد."
+
+msgid "An internal error occurred while scanning products."
+msgstr "هنگام بررسی محصولات خطای داخلی رخ داد."
+
+msgid "An internal error occurred while starting the scan."
+msgstr "هنگام شروع بررسی خطای داخلی رخ داد."
 
 msgid "Available on backorder"
 msgstr "قابل پیش‌خرید"
@@ -60,17 +78,20 @@ msgstr "فروشگاه خود را از نظر کیفیت بررسی کنید!"
 msgid "Choose a product image"
 msgstr "انتخاب تصویر محصول"
 
+msgid "Choose a valid shipping class."
+msgstr "یک کلاس حمل‌ونقل معتبر انتخاب کنید."
+
 msgid "Choose a valid stock status for every variation."
 msgstr "برای هر تنوع وضعیت موجودی معتبری انتخاب کنید."
 
 msgid "Choose a valid stock status."
 msgstr "وضعیت موجودی معتبری انتخاب کنید."
 
+msgid "Choose how products are checked."
+msgstr "نحوهٔ بررسی محصولات را انتخاب کنید."
+
 msgid "Choose how to donate"
 msgstr "روش حمایت را انتخاب کنید"
-
-msgid "Choose how variation prices are checked."
-msgstr "مشخص کنید قیمت تنوع‌های محصولات متغیر چگونه بررسی شود."
 
 msgid "Choose image"
 msgstr "انتخاب تصویر"
@@ -80,6 +101,54 @@ msgstr "تقویم نمایش تاریخ آخرین اسکن و نام فایل 
 
 msgid "Close"
 msgstr "بستن"
+
+msgid "Welcome to Shop Inspector"
+msgstr "به بازرس فروشگاه خوش آمدید"
+
+msgid "Take a quick tour to learn the main areas of the module."
+msgstr "برای آشنایی با بخش‌های اصلی افزونه، یک تور کوتاه را ببینید."
+
+msgid "Finish"
+msgstr "پایان"
+
+msgid "Skip tour"
+msgstr "رد کردن تور"
+
+msgid "Module guide"
+msgstr "راهنمای افزونه"
+
+msgid "Step {current} of {total}"
+msgstr "گام {current} از {total}"
+
+msgid "Dashboard overview"
+msgstr "نمای کلی داشبورد"
+
+msgid "Use these tabs to switch between the dashboard and scan settings."
+msgstr "از این تب‌ها برای جابه‌جایی بین داشبورد و تنظیمات اسکن استفاده کنید."
+
+msgid "Start a product scan"
+msgstr "شروع اسکن محصولات"
+
+msgid "Start a scan to inspect your WooCommerce products and build a quality report."
+msgstr "یک اسکن برای بررسی محصولات ووکامرس و ساخت گزارش کیفیت شروع کنید."
+
+msgid "Store health summary"
+msgstr "خلاصه وضعیت فروشگاه"
+
+msgid "Review the average health score and the number of critical issues, warnings, and healthy products."
+msgstr "امتیاز میانگین سلامت و تعداد مشکلات بحرانی، هشدارها و محصولات سالم را بررسی کنید."
+
+msgid "Issue details and filters"
+msgstr "جزئیات و فیلترهای مشکلات"
+
+msgid "Search products, filter detected issues, review health scores, and open products to fix them."
+msgstr "محصولات را جستجو کنید، مشکلات کشف‌شده را فیلتر کنید، امتیازات سلامت را ببینید و برای اصلاح آن‌ها صفحه محصول را باز کنید."
+
+msgid "Reports and scan status"
+msgstr "گزارش‌ها و وضعیت اسکن"
+
+msgid "Download the report and check when the latest scan was performed."
+msgstr "گزارش را دانلود کنید و زمان انجام آخرین اسکن را بررسی کنید."
 
 msgid "Continue to secure payment"
 msgstr "رفتن به صفحه پرداخت"
@@ -99,6 +168,9 @@ msgstr "مشکلات بحرانی"
 msgid "Cryptocurrency"
 msgstr "ارز دیجیتال"
 
+msgid "Custom product ID"
+msgstr "شناسهٔ محصول سفارشی"
+
 msgid "Dashboard"
 msgstr "داشبورد"
 
@@ -110,6 +182,12 @@ msgstr "توضیحات کامل"
 
 msgid "Developed by"
 msgstr "توسعه:"
+
+msgid "Disabled"
+msgstr "غیرفعال"
+
+msgid "Display settings"
+msgstr "تنظیمات نمایش"
 
 msgid "Donate to the project"
 msgstr "حمایت مالی از پروژه"
@@ -198,6 +276,9 @@ msgstr "مشکلات شناسایی‌شده"
 msgid "Last scan"
 msgstr "آخرین بررسی"
 
+msgid "Leave empty in product templates to use the current product."
+msgstr "در قالب‌های محصول خالی بگذارید تا از محصول فعلی استفاده شود."
+
 msgid "Loading detected fields..."
 msgstr "در حال بارگذاری فیلدهای شناسایی‌شده..."
 
@@ -216,6 +297,9 @@ msgstr "توضیحات کامل ندارد"
 msgid "Missing or invalid shipping weight"
 msgstr "وزن محصول نیازمند ارسال خالی یا نامعتبر است"
 
+msgid "Missing shipping class"
+msgstr "کلاس حمل‌ونقل ندارد"
+
 msgid "Missing short description"
 msgstr "توضیح کوتاه ندارد"
 
@@ -225,17 +309,29 @@ msgstr "شبکه: %s"
 msgid "Next"
 msgstr "بعدی"
 
+msgid "No"
+msgstr "خیر"
+
+msgid "No active scan was found or it cannot be canceled."
+msgstr "بررسی فعالی پیدا نشد یا قابل لغو نیست."
+
 msgid "No editable product fields were submitted."
 msgstr "فیلد قابل ویرایشی ارسال نشده است."
 
 msgid "No issues detected"
 msgstr "موردی شناسایی نشد"
 
+msgid "No issues found."
+msgstr "موردی پیدا نشد."
+
 msgid "No matching variation can be edited in this panel."
 msgstr "تنوع قابل‌ویرایشی در این بخش پیدا نشد."
 
 msgid "No product changes were submitted."
 msgstr "تغییری برای ذخیره ارسال نشده است."
+
+msgid "No product is available to display."
+msgstr "محصولی برای نمایش وجود ندارد."
 
 msgid "No products match the filter."
 msgstr "محصولی با این فیلتر پیدا نشد."
@@ -245,6 +341,9 @@ msgstr "هنوز گزارشی ثبت نشده است. برای شروع، روی
 
 msgid "No report yet"
 msgstr "هنوز گزارشی نیست"
+
+msgid "No shipping class"
+msgstr "بدون کلاس حمل‌ونقل"
 
 msgid "No valid price"
 msgstr "قیمت معتبر ندارد"
@@ -266,6 +365,9 @@ msgstr "یک یا چند فیلد ارسالی در این بخش قابل وی�
 
 msgid "One or more variations have no valid price"
 msgstr "یک یا چند تنوع بدون قیمت معتبر"
+
+msgid "Only when the store has shipping classes"
+msgstr "فقط وقتی فروشگاه کلاس حمل‌ونقل دارد (پیشنهادی)"
 
 msgid "Open WooCommerce settings"
 msgstr "بازکردن تنظیمات ووکامرس"
@@ -317,6 +419,9 @@ msgstr "متن محصول معتبر نیست."
 
 msgid "Products in report"
 msgstr "محصولات در گزارش"
+
+msgid "Products that need shipping are reported when they have no shipping class. Stores that have not created any shipping class are never affected."
+msgstr "محصولات نیازمند ارسال که کلاس حمل‌ونقل ندارند گزارش می‌شوند. فروشگاه‌هایی که هیچ کلاس حمل‌ونقلی نساخته‌اند اصلاً تحت تأثیر قرار نمی‌گیرند."
 
 msgid "QR code for %s"
 msgstr "کد QR برای %s"
@@ -396,6 +501,15 @@ msgstr "تنظیمات"
 msgid "Settings saved successfully."
 msgstr "تنظیمات با موفقیت ذخیره شد."
 
+msgid "Shipping class"
+msgstr "کلاس حمل‌ونقل"
+
+msgid "Shipping class check"
+msgstr "بررسی کلاس حمل‌ونقل"
+
+msgid "Shipping classes could not be loaded."
+msgstr "بارگذاری کلاس‌های حمل‌ونقل ممکن نشد."
+
 msgid "Shipping weight"
 msgstr "وزن محصول"
 
@@ -416,6 +530,9 @@ msgstr "توضیح کوتاه"
 
 msgid "Show fields to fix"
 msgstr "نمایش فیلدهای نیازمند اصلاح"
+
+msgid "Show issues"
+msgstr "نمایش مشکلات"
 
 msgid "Solar Hijri (Jalali)"
 msgstr "شمسی"
@@ -453,8 +570,20 @@ msgstr "محصول ذخیره شد، اما گزارش آن به‌روز نشد
 msgid "The product was saved, but its report could not be saved. Run the scan again."
 msgstr "محصول ذخیره شد، اما گزارش آن ذخیره نشد. لطفاً دوباره اسکن را اجرا کنید."
 
+msgid "The scan engine is unavailable."
+msgstr "موتور بررسی در دسترس نیست."
+
+msgid "The scan page number is invalid."
+msgstr "شماره صفحهٔ بررسی نامعتبر است."
+
+msgid "The scan was canceled."
+msgstr "بررسی لغو شد."
+
 msgid "This is a store-wide WooCommerce setting, not a product field."
 msgstr "این گزینه تنظیم عمومی ووکامرس است و به یک محصول خاص تعلق ندارد."
+
+msgid "To use Shop Inspector, install and activate WooCommerce first."
+msgstr "برای استفاده از بازرس فروشگاه، ابتدا ووکامرس را نصب و فعال کنید."
 
 msgid "Uncategorized"
 msgstr "دسته‌بندی نشده"
@@ -492,14 +621,23 @@ msgstr "هشدارها"
 msgid "Weight unit"
 msgstr "واحد وزن"
 
+msgid "WooCommerce is not active."
+msgstr "ووکامرس فعال نیست."
+
 msgid "WooCommerce product quality inspector"
 msgstr "بازرس کیفیت محصولات ووکامرس"
+
+msgid "Yes"
+msgstr "بله"
 
 msgid "You cannot edit this product."
 msgstr "اجازهٔ ویرایش این محصول را ندارید."
 
 msgid "You do not have permission to edit products."
 msgstr "اجازهٔ ویرایش محصولات را ندارید."
+
+msgid "You do not have permission."
+msgstr "شما دسترسی لازم را ندارید."
 
 msgid "products scanned"
 msgstr "محصول بررسی‌شده"
@@ -509,3 +647,6 @@ msgstr "{count} محصول"
 
 msgid "← Back to dashboard"
 msgstr "← بازگشت به داشبورد"
+
+msgid "Islamic Hijri (Lunar)"
+msgstr "هجری قمری اسلامی"

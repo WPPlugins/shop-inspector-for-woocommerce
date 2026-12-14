@@ -2,7 +2,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 class Shop_Inspector_Exporter {
     public static function download_csv() {
-        if ( ! current_user_can( 'manage_woocommerce' ) ) { wp_die( 'Access denied', '', array( 'response' => 403 ) ); }
+        if ( ! current_user_can( 'manage_woocommerce' ) ) { wp_die( esc_html__( 'Access denied', 'shop-inspector-for-woocommerce' ), '', array( 'response' => 403 ) ); }
         check_admin_referer( 'shop_inspector_export_csv' );
         $rows = get_option( SHOP_INSPECTOR_OPTION_RESULTS, array() );
         if ( ! is_array( $rows ) ) {
