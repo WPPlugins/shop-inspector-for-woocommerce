@@ -5,12 +5,12 @@ Requires at least: 6.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
 WC requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.5.09.62
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Audit WooCommerce products for catalog quality issues and export findings to CSV.
+Identify missing product data, catalog errors, and quality issues in your WooCommerce store. Scan products, review and fix issues right where you find them, and export detailed reports to CSV.
 
 == Description ==
 
